@@ -1,4 +1,4 @@
-'''FUDforum''' includes numerous [[Features overview|features]]. This chapter will briefly overview some of those features to give you an idea about the capabilities of FUDforum.
+'''FUDforum''' includes numerous features. This chapter will briefly overview some of those features to give you an idea about the capabilities of FUDforum.
 
 ==Built-in Search Engine Optimization==
 Unlike many forum packages, we have SEO built right into our system, with SEO friendly URLs without question marks, and URLs that match the title of the forum posts.  You just need to follow the instructions in the FAQ to enable the SEO features.
@@ -151,3 +151,5 @@ Considerable care has been taken to ensure that, given the available programming
 To achieve this level of security, by default FUDforum stores files using the least possible file permissions (0600 for files and 0700 for directories), which allow only the user account under which the web server is running to access FUDforum's files.
 
 Although you may think that giving a web server ownership of the files is equivalent to allowing access to anyone, that is simply not the case. On a secure server, for example, the administrator should implement a PHP open_basedir limitation to restrict PHP scripts from accessing files in directories not owned by a current virtual host, thus preventing access through PHP to source code and data files of FUDforum.
+
+[[Category:Documentation|1]]
