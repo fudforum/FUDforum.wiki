@@ -18,3 +18,15 @@ If you find that the software on your server is older than the version needed fo
 * Oracle - http://www.oracle.com/database
 * PostgreSQL - http://www.postgresql.org/
 * SQlite - http://www.sqlite.org/
+
+=== PHP configuration ===
+To test your PHP setup is pretty simple, create a file called ''test.php'' in your web browsable directory into which put the following contents:
+ <nowiki><?php
+ phpinfo();
+ ?></nowiki>
+If your PHP is installed correctly this will provide a full page of diagnostic information. If you do not get the diagnostic information your PHP is misconfigured and is not working. If you are running your own web server consider installing PHP (resources at http://www.php.net), if you are using a hosting provider ask them to install PHP, or consider switching to provider that does offer PHP.
+
+Once you get the phpinfo page, things to look for are:
+* PHP version - must be 5.1 or higher.
+* Database support - you should see a section for MySQL, PostgreSQL, SQLite or whatever database you will use. If not, ask your server admin to enable it.
+* Pspell support - not required for FUDforum to run, but if you intend to use the built in spell checker, pspell support must be enabled.
