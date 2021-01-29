@@ -15,7 +15,7 @@ If you find that the software on your server is older than the version needed fo
 
 * PHP - http://www.php.net/
 * MySQL - http://www.mysql.com/
-* Oracle - http://www.oracle.com/database ([[FUDforum 3.0.2]] and later)
+* Oracle - http://www.oracle.com/database
 * PostgreSQL - http://www.postgresql.org/
 * SQlite - http://www.sqlite.org/
 
