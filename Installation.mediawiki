@@ -124,8 +124,6 @@ Once you've accessed the script, you will see the welcome page of the installati
 ====Step #1: Path of System Files and Directories====
 During the 1st step of the FUDforum installation, you get the opportunity to specify where you want the forum's files to be installed, as well as the URL of the forum. The install script will automatically put some default values for the options asked, you can use those values, or you can change them.
 
-{{Important|If your PHP has ''safe_mode'' enabled (unlikely as the PHP team is busy de-supported it), you'll see an indicator that it is enabled in red on top of the install wizard. If safe_mode is enabled, you CAN NOT specify the directory where you've placed install.php as Server Root or Forum Data Root.}}
-
 =====Web Directory=====
 The Web Directory field allows you to specify the directory path where the forum's browsable files will be stored on your server's hard-drive. You will need to specify the full path to the directory. For example: 
  *NIX: /home/user/public_html/forum/
@@ -165,7 +163,7 @@ If you do not not have a shell account you can assign proper permissions to a di
 * Press OK
 
 =====Forum URL=====
-Enter the URL to your forum. When the forum is installed, visitors will be able to access it by going to this URL. Any files places inside [[Installation#Server_Root|Server Root]] should be accessible by going to this URL. For example, if you install FUDforum in /dir/html'''/myforum''', your WWW_ROOT should be <nowiki>http://server:port</nowiki>'''/myforum/'''.
+Enter the URL to your forum. When the forum is installed, visitors will be able to access it by going to this URL. Any files places inside Server Root should be accessible by going to this URL. For example, if you install FUDforum in /dir/html'''/myforum''', your WWW_ROOT should be <nowiki>http://server:port</nowiki>'''/myforum/'''.
 
 =====URL Check=====
 Turn off this check if you are getting errors pertaining to the ''Forum URL'' not matching the ''Web Directory'' and are certain that the paths indicated are correct (not recommended!)
@@ -206,3 +204,70 @@ The name of the database, where the forum's data will be stored.
 A alphanumeric string that will be prepended to all FUDforum's table names. This is done to prevent conflicts with your existing tables, which may share same names as the tables used by FUDforum. As well as allow you to install multiple forums into a single SQL database by specifying a different prefix.
 
 By default, this option has a value of "fud30_", if you are not sure, leave this value as is.
+
+====Step #3: Cookie Domain====
+Cookies are little bits of information that are stored on the user's computer, which are sent by the browser to the website which set them. Unless otherwise specified, FUDforum uses cookies to track the currently logged in users, thus the user is not required to login every time.
+
+In order for the cookie to be set properly, it needs to have a correct domain specified for which you are sending a cookie. The installation script automatically figures out the most optimal cookie domain based on the URL you've entered in [[Installation#Forum_WWW_Root|step #1]].
+
+If you decide to change this value '''make sure''' the domain has no less than two dots (2 x '.') in it, for example:
+: .mydomain.com
+This is necessary because many browsers will not accept a cookie unless the domain has at least 2 dots in it.
+
+Due to the nature of cookies, cookies cannot be set for IP address' or domains without any dot's in them. In this case, the forum will revert to using URL based sessions to keep track of users. The downside of this, is that after certain period of inactivity, usually 30 minutes, the session will expire and the user will be required to re-login.
+
+====Step #4: Forum Theme====
+In this step you get to choose the language and template set that your forum will use. 
+
+Select appropriate values from the list of available languages and template sets or accept the defaults.
+
+These setting are not permanent, and if you so desire, you will be able to change it later once the forum has been installed from the [[Theme Manager]].
+
+====Step #5: Admin Account====
+The last step of the installer involves the creation of the first administrator account. You will need to enter the administrator's login name, password and the email address into the specified text boxes. For best security, do not use easily guessable login names like "admin" or "administrator".
+
+You will be able to [[Moderator/User_Manager#Forum_Administrator|add additional administrators]] once the forum is installed.
+
+====Installation Complete====
+The forum installation has now been completed, if you click on the next button you will be taken to a login form that will allow you to login into the administrator account you've created on [[#Step #5: Admin Account|step #5]]
+
+It is of '''critical importance''' that you remove the '''install.php''' file once the installation process has been completed. Otherwise someone could re-install over the forum you have created.
+
+===Command line installation===
+The installer can also run in command line mode. 
+This allows hosts and experienced users to perform repeated and/or automated FUDforum installations.
+
+====Running the installer from command line====
+You can run the installer on the command line in interactive or automated mode. For automated installation, create file called ''install.ini'' (''fud_config.ini'' in older releases) with the below settings. If this file is not present, or some setting are missing, the script will interactively prompt for them:
+
+ ; Settings for command line installer
+ WWW_ROOT                = "http://127.0.0.1:8080/forum/"
+ SERVER_ROOT             = "/home/lampstack/apache2/htdocs/forum/"
+ SERVER_DATA_ROOT        = "/home/lampstack/apache2/htdocs/forum/"
+ DBHOST                  =
+ DBHOST_USER             = root
+ DBHOST_PASSWORD         = dbpassword
+ DBHOST_DBNAME           = fudforum
+ DBHOST_TBL_PREFIX       = fud30_
+ DBHOST_DBTYPE           = mysql
+ COOKIE_DOMAIN           = 127.0.0.1
+ LANGUAGE                = en
+ TEMPLATE                = default
+ ROOT_LOGIN              = admin
+ ROOT_PASS               = admin
+ ADMIN_EMAIL             = "me@myserver.com"
+
+To start the command line installer, run:
+ php install.php
+
+Remove the installer, etc.
+ sudo rm install.php
+ sudo rm uninstall.php 
+ sudo rm upgrade.php 
+ sudo rm fudforum_archive
+ sudo rm install-final.php
+  
+Make the files accessible by apache:
+ sudo chown -R apache /home/lampstack/apache2/htdocs/forum/
+
+Now you can access it at http://127.0.0.1:8080/forum/
