@@ -1,2 +1,4 @@
 * [[Home|Introduction]]
 * [[Features]]
+* [[Installation]]
+* [[Upgrading]]
