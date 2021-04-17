@@ -128,11 +128,11 @@ The maximum number of bytes of private messages that an administrator can have a
 
 The path of cookie used by the forum. Outside of this path the cookie will not be accessible.
 
-By default the cookie path is the path to the forum. For example, if your forum URL is "http://mydomain.com/forum/" the cookie path will be "/forum/". If you wanted your entire site to be able to access the forum's cookies, change the value of this option to "/".
+By default the cookie path is the path to the forum. For example, if your forum URL is "<nowiki>http://mydomain.com/forum/</nowiki>" the cookie path will be "/forum/". If you wanted your entire site to be able to access the forum's cookies, change the value of this option to "/".
 
 ===Cookie Domain===
 
-The domain name for which a cookie is being set, the domain MUST be the same as the one used to access the forum, as specified in the [[Global Settings Manager#WWW_ROOT|WWW_ROOT]] option.  For example, if your site is at http://www.mysite.com/forum/, this would be .mysite.com.
+The domain name for which a cookie is being set, the domain MUST be the same as the one used to access the forum, as specified in the [[Global Settings Manager#WWW_ROOT|WWW_ROOT]] option.  For example, if your site is at "<nowiki>http://www.mysite.com/forum/</nowiki>", this would be .mysite.com.
 
 '''For browser compatibility this values MUST have no less the two '.' in it.'''
 
@@ -171,3 +171,145 @@ Always check to make sure that the referring URL is on the same domain as the fo
 ===Session IP Validation===
 
 Whether or not to validate session's against user IP While this may increase security it will cause annoyances for users who's IP address frequently changes as they will need to re-login each time their IP changes.
+
+==Custom Avatar Settings==
+
+===Avatar Approval===
+
+This toggle defines whether or not the administrator(s) need to approve all the URL and Uploaded avatars before they are activated.
+Leave this option set to YES, unless you have absolute faith in your users and are certain they will follow the size limitations you've defined.
+
+===Allow Flash (swf) avatars===
+
+Allow users to upload Macromedia Flash avatars, not recommended unless you trust your users implicitly, since Flash animation can potentially trigger various browser events.
+
+===Custom Avatars===
+
+FUDforum allows for a number of ways that a user can specify their avatar, if avatars are allowed. This option allows you to define is avatars are allowed and if so, what type of avatars the users may use.	
+
+The URL and Uploaded avatars will first need to be approved by the administrator  before they are activated, unless you specified in the [[Global Settings Manager#Custom_Avatar_Settings|Avatar Approval]] option, that the administrator  does not need to approve those avatars.
+
+*'''URL''' The user can specify their avatar by entering a URL of an image.
+
+*'''Uploaded''' The user can upload an image from their hard drive to be their avatar.
+
+*'''Built In''' The user choose an avatar from the ones available in the forum's avatar gallery. Note: You can add avatars into the avatar gallery via the [[Avatar_Manager|Avatar Manager]] control panel.
+
+*'''ALL''' The user can specify their avatar by specifying a URL to an image, uploading one to the server or choosing from the forum avatar galleries.
+
+*'''OFF''' The avatars are disabled.
+
+Note: The actual control panel will have additional values allowing you choose a combination of any of the first three options.
+
+===Maximum Size of Custom Avatars===
+
+This is a limit, in bytes, on how big of an image a user can upload as their avatar.
+
+===Maximum Dimensions of the Avatar Image===
+
+This the maximum width x height dimensions of the avatar the user can specify.
+
+==Signature Settings==
+
+===Allow Signatures===
+
+Whether or not forum users can specify signatures that will be appended to their messages.
+
+===Tag Style===
+
+What kind of text formatting options are available to the user.
+
+*'''FUDcode''' Users can use [[fudcode|FUDcode]] styling tags to format their messages.
+
+*'''HTML''' The users can use HTML inside their messages.
+
+*'''NONE''' only plain text is allowed.
+
+===Allow Smilies===
+
+Whether or not smilies/emoticons in signatures will be converted to their graphical equivalents.
+
+===Allow Images===
+
+Whether or not images are allowed in signatures.		
+
+===Maximum Number of Images===
+
+This option allows you to limit how many images can users include inside their signatures.
+
+Note: This limit will only work if the tag style is FUDcode, won't work if you allowed your visitors to use HTML.
+
+==Spell Checker==
+
+===Spell check enabled===
+
+Whether or not the spell checker is enabled.
+
+This option will only work if your PHP has the pspell module enabled.
+
+==E-mail Settings==
+
+===Allow E-mail===
+
+Allow the users to send E-mails to other forum members using the forum's internal E-mail client. If this option is enabled, you will note a "''Click here to e-mail the user''" link in users' profiles.
+
+===Use SMTP To Send E-mail===
+
+Whether or not to use FUDforum SMTP gateway to send E-mail instead of standard PHP mail() function.
+
+Note: Not recommended, unless you need SMTP AUTH or wish to use alternate SMTP server on UNIX systems.
+
+===SMTP Server===
+
+The IP or host name of the SMTP server to use when sending out E-mails via SMTP.
+
+To send all E-Mails via GMail's SMTP server, enter ''smtp.gmail.com'' into this field. This will only work if you have enabled "''Use SMTP To Send E-mail''" in your GMail settings.
+
+===SMTP Server Port===
+
+The the port on which to connect to the SMTP server. The default port is ''25''. The port for TLS connections, like GMail, is normally ''587''.
+
+===SMTP Server Timeout===
+
+The number of seconds to wait for the SMTP server to respond to a request. The default is 10 seconds.
+
+===SMTP Server Login===
+
+If your SMTP server requires SMTP Authentication, use this field to specify the login name that will be used when accessing the SMTP server.
+
+For GMail, enter your full gmail address into this field. I.e. ''mylogin@gmail.com''.
+
+===SMTP Server Password===
+
+If your SMTP server requires SMTP Authentication, use this field to specify the password that will be passed to the SMTP server.
+
+For GMail, enter your gmail password.
+
+===E-mail Confirmation===
+
+If enabled each new registration will need to be confirmed via E-mail. A special URL will be sent to the e-mail specified by the user during registration, which once accessed will activate their account.
+
+Unconfirmed accounts will be removed after a set amount of days as defined by the [[Global Settings Manager#Unconfirmed_User_Expiry|UNCONF_USER_EXPIRY]] option.
+
+===Administrator E-Mail===
+
+The e-mail address of the administrator.
+
+===Notify From===
+
+All of the system e-mails sent from the forum, such as e-mail post notification, registration confirmation etc... will come from this address.
+
+===Notify W/Body===
+
+If enabled, then e-mail notifications will include the complete HTML body of the message, allowing the user to read the message's text via their e-mail client as well as reply to the message by clicking on the reply/quote buttons.
+
+In the event the user's e-mail client does not support HTML, the e-mail contains a text version of the message as well.
+
+===Smart Notification===
+
+Enable 'smart' e-mail notification mechanism that would only notify users if they read previous notification. This prevents filling up of the user's mailbox with notifications if they are not reading them.	
+
+===Disable e-mail notifications===
+
+Disable the system for sending e-mail notification pertaining to new messages and topics being posted to the forums regardless of the user's settings.
+
