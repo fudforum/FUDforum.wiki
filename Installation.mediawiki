@@ -168,7 +168,7 @@ Enter the URL to your forum. When the forum is installed, visitors will be able 
 =====URL Check=====
 Turn off this check if you are getting errors pertaining to the ''Forum URL'' not matching the ''Web Directory'' and are certain that the paths indicated are correct (not recommended!)
 
-Once you've entered all the values, click on the next link to proceed to [[#Step #2: Database Settings|step #2]] of the installation.
+Once you've entered all the values, click on the next link to proceed to [[Installation#Step #2: Database Settings|step #2]] of the installation.
 
 ====Step #2: Database Settings====
 Now that the forum's files were successfully decompressed, you will now need to specify the database settings for your forum.
@@ -229,7 +229,7 @@ The last step of the installer involves the creation of the first administrator 
 You will be able to [[Moderator/User_Manager#Forum_Administrator|add additional administrators]] once the forum is installed.
 
 ====Installation Complete====
-The forum installation has now been completed, if you click on the next button you will be taken to a login form that will allow you to login into the administrator account you've created on [[#Step #5: Admin Account|step #5]]
+The forum installation has now been completed, if you click on the next button you will be taken to a login form that will allow you to login into the administrator account you've created on [[Installation#Step #5: Admin Account|step #5]]
 
 It is of '''critical importance''' that you remove the '''install.php''' file once the installation process has been completed. Otherwise someone could re-install over the forum you have created.
 
