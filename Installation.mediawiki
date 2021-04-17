@@ -4,9 +4,9 @@ This section describes the process of '''installing FUDforum''' on a webserver.
 Before proceeding with the installation process, it is recommended that you determine that you have all of the software needed for the operation of FUDforum:
 
 * You need a web server like Apache, Nginx or IIS that can run PHP programs.
-* FUDforum requires PHP 5.1 or higher (we recommend installing the latest version)
+* FUDforum requires PHP 7 or higher (we recommend installing the latest version)
 * A SQL database: (choose one of the following databases)
-** MySQL 4.1.2 or greater
+** MySQL 5.5 or greater
 ** Oracle database 9i or higher.
 ** PostgreSQL 8.1 or better.
 ** SQLite (ships with PHP 5 and later releases).
@@ -27,7 +27,7 @@ To test your PHP setup is pretty simple, create a file called ''test.php'' in yo
 If your PHP is installed correctly this will provide a full page of diagnostic information. If you do not get the diagnostic information your PHP is misconfigured and is not working. If you are running your own web server consider installing PHP (resources at http://www.php.net), if you are using a hosting provider ask them to install PHP, or consider switching to provider that does offer PHP.
 
 Once you get the phpinfo page, things to look for are:
-* PHP version - must be 5.1 or higher.
+* PHP version - must be 7 or higher.
 * Database support - you should see a section for MySQL, PostgreSQL, SQLite or whatever database you will use. If not, ask your server admin to enable it.
 * Pspell support - not required for FUDforum to run, but if you intend to use the built in spell checker, pspell support must be enabled.
 
@@ -48,7 +48,7 @@ at the prompt and press enter. You should get a version number that looks someth
  +-----------+
  | VERSION() |
  +-----------+
- | 4.1.2     |
+ | 5.5.35    |
  +-----------+</nowiki>
 
 METHOD 2: Checking with PHP
@@ -65,7 +65,7 @@ The second way to check involves using PHP, again it's quite simple. Just make a
 * replace the USER_NAME with your mysql user id
 * replace the PASSWORD with your mysql user password
 
-If your MySQL version is lower than 4.1.2, you need to upgrade to a later release.
+If your MySQL version is lower than 5.5, you need to upgrade to a later release.
 
 === Oracle setup ===
 FUDforum supports Oracle 9i and higher database releases (older versions might work as well, but will not be supported).
@@ -107,9 +107,9 @@ Once the files are retrieved, run the following commands to generate the file ar
 
 Copy the ''install.php'' and ''fudforum_archive'' to where you need to install the forum.
 
-Note: You will need to have a php binary installed on your system in order to generate the ''fudforum_archive'' file. If you already have a php binary in your system, but it is not inside ''/usr/bin/php'', modify the 1st line inside the ''create_file_archive'' script to reflect the proper path of the php binary on your system.
+Note: You will need to have a PHP binary installed on your system in order to generate the ''fudforum_archive'' file. If you already have a PHP binary in your system, but it is not inside ''/usr/bin/php'', modify the 1st line inside the ''create_file_archive'' script to reflect the proper path of the PHP binary on your system.
 
-Note: If you want a smaller archive and have php compiled with the zlib module, you can pass a 2nd argument to the ''create_file_archive script'', which would compress the archive file. This will result in a file that is approximately 1/3 the size.
+Note: If you want a smaller archive and have PHP compiled with the ZLIB module, you can pass a 2nd argument to the ''create_file_archive script'', which would compress the archive file. This will result in a file that is approximately 1/3 the size.
 
 == Installation ==
 Now that you have the FUDforum installation files, ''install.php'' and ''fudforum_archive'', copy them into a web browsable directory. It is recommended to copy the files into the web directory where you intend to install the forum. 
