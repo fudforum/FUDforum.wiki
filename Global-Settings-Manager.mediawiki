@@ -1,0 +1,40 @@
+The '''Global Settings Manager''' [[admin control panel]] allows administrators to alter the various system settings of the forum. Pay careful attention to what you are doing while making changes on this control panel, since it is possible to break your forum by entering wrong values in certain places.
+
+Due to the importance of this control panel there is basic help for every option on the control panel itself.
+
+==Primary Forum Options==
+
+===Forum Title===
+The title of the forum. This title will appear inside the forum header and HTML &lt;title&gt; tag.
+
+===Forum Description===
+Description of the forum. This description will appear inside the forum and HTML header (description meta tag).
+
+===Forum Enabled===
+This toggle shows you whether or not your forum is enabled as well as allows you to enable and disable your
+forum.
+
+When your forum is disabled the users will see the message you put inside [[#Disabled_Reason|Disabled Reason]] when they try to access any of the forum's pages.
+
+===Disabled Reason===
+When your forum is disabled this message, which can contain HTML will be displayed to anyone trying to access the forum's pages.
+
+===Allow Registration===
+This toggle allows you to enable or disable new user registration.
+
+==Forum Directory Paths==
+
+===WWW Root===
+
+This is the base URL of your forum.
+Do not alter this option unless you are 100% certain of what you are doing.
+
+===WWW Root (disk path)===
+
+The location on the disk where the forum's images are stored.	
+If you change this directory make sure the webserver has write permissions to it. Safe Mode users also must make sure the directory is owned by the same account as the webserver.
+
+===Data Root===
+
+The directory where the forum's internal data is being stored.
+If you change this directory make sure the webserver has write permissions to it. Safe Mode users also must make sure the directory is owned by the same account as the webserver.
