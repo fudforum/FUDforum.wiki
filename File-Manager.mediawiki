@@ -1,4 +1,4 @@
-The '''File Manager''' [[admin control panel]] allows you to easily manage files inside the forum's directories. Using this tool you can change file permissions, upload files, delete files as well as download files using your web browser.
+The '''File Manager''' [[Administration|admin control panel]] allows you to easily manage files inside the forum's directories. Using this tool you can change file permissions, upload files, delete files as well as download files using your web browser.
 
 The file manager displays the file and directory listing akin to the one shown by the *NIX ''ls -lia'' command, with a slight addition of showing the permission's integer value. File List Example:
  Mode			Owner	Group	Size	Date	Time		Name		Action
