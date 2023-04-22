@@ -1,4 +1,4 @@
-Description of FUDforum [[table]] '''fud30_buddy'''. This table tracks users' lists of friends.
+Description of FUDforum table '''fud30_buddy'''. This table tracks users' lists of friends.
 
 == Fields ==
 {| class="wikitable sortable"
