@@ -2,7 +2,7 @@ The '''Compact Messages''' [[admin control panel]] will compact FUDforum's messa
 
 During normal operation, FUDforum only writes to its message files, never deletes from it, this is done because it has great performance benefits and is a very fast way to store message bodies. If you are running low on drive space, you can try to have FUDforum try to compact its message files, this will remove all the old unused bodies off all edited messages.
 
-IMPORTANT: Please [[backup]] your data before running the compactor. In the unlikely event of the utility failing, you may lose all your data!
+'''IMPORTANT:''' Please [[backup]] your data before running the compactor. In the unlikely event of the utility failing, you may lose all your data!
 
 ==Search and replace text==
 Text in message bodies can be changed during the message rebuild process. This is handy if a frequently used URL changed, or if you just need to change/get rid of some offensive text.
