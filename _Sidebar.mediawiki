@@ -4,4 +4,5 @@
 * [[Installation]]
 * [[Upgrading]]
 * [[Administration]]
+* [[Support]]
 * [[Internals]]
