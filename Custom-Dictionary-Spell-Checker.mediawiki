@@ -2,4 +2,4 @@ The '''Custom Dictionary Spell Checker''' [[admin control panel]] allows adminis
 
 Enter one word per line and click ''Add Words'' when done.
 
-Note that this control panel will be disabled on systems without the [https://www.php.net/manual/en/book.enchant.php|Enchant] extension.
+Note that this control panel will be disabled on systems without the [https://www.php.net/manual/en/book.enchant.php Enchant] extension.
