@@ -2,3 +2,5 @@ This category contains articles related to FUDforum's Development. Intended audi
 
 * [[Database tables]]
 * [[Binary options]]
+
+NOTE: FUDforum reads the [[Current version]] page to get the latest version and download URL. Please do not change the format.
