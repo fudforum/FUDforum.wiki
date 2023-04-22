@@ -26,7 +26,7 @@ The codes specified in the 'Smiley Text' option will be replaced with this image
 
 The preview of image you've selected in the 'Smiley Image' option.
 
-{{Note|The preview will not appear if you manually enter the image filename in the 'Smiley Image' option.}}
+The preview will not appear if you manually enter the image filename in the 'Smiley Image' option.
 
 At the bottom of the 'Smiley Manager' there is a list of all the smilies that are supported by the forum. Beside each smiley there are 3 control links allowing the administrator to change the smiley settings.
 
