@@ -1,0 +1,1 @@
+3.1.2::https://sourceforge.net/projects/fudforum/files/v3.1.2/FUDforum%203.1.2.zip/download
