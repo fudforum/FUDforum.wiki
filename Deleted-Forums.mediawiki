@@ -4,4 +4,4 @@ When a forum is deleted, it is not immediately removed from the database, but ra
 
 This control panel allows the administrator to see all the forums inside the 'recycle bin' and allows the administrator to either restore the forum, by choosing a category where to restore the forum by clicking on the 'Reassign' button or to truly delete the forum by clicking on the delete link.
 
-{{Tip|It is a good idea to run the [[Compact Messages|Compact Messages]] utility after deletion of a forum, especially if that forum had many messages in it.}}
+It is a good idea to run the [[Compact Messages|Compact Messages]] utility after deletion of a forum, especially if that forum had many messages in it.
