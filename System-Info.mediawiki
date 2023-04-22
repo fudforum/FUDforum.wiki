@@ -1,4 +1,4 @@
-The '''System Info''' [[admin control panel]] provides various details about the server setup of the machine FUDforum is running on, including:
+The '''System Info''' [[Administration|admin control panel]] provides various details about the server setup of the machine FUDforum is running on, including:
 
 * FUDforum Version
 * PHP Version
