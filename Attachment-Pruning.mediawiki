@@ -1,4 +1,4 @@
-The '''Attachment Pruning''' [[admin control panel]] allows the administrator to remove attachments posted prior to a specified date. For example if you enter a value of 10 and select "days" this form will offer to delete attachments older then 10 days.
+The '''Attachment Pruning''' [[Administration|admin control panel]] allows the administrator to remove attachments posted prior to a specified date. For example if you enter a value of 10 and select "days" this form will offer to delete attachments older then 10 days.
 
 Once you click on the prune button the forum will calculate the number of attachments that will be affected by the pruning and ask you to confirm that you indeed wish to prune that number of attachments. If you confirm the process the affected files will be removed.
 
