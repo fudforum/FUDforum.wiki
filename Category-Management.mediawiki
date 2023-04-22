@@ -1,4 +1,4 @@
-This '''Category Manager''' [[admin control panel]] allows administrators to create, edit, remove and reposition the categories for their forums. FUDforum uses categories as containers to logically group forums together.
+This '''Category Manager''' [[Administration|admin control panel]] allows administrators to create, edit, remove and reposition the categories for their forums. FUDforum uses categories as containers to logically group forums together.
 
 ==Add/ edit category==
 At the top of the page is a form that will allow you to add a new category. When you are editing a category, the form's values will be filled up with the category's properties allowing you to edit them.
