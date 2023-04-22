@@ -17,7 +17,7 @@ You should always include the URL of the page where the bug had occurred even if
 A good bug report should also include information about the system on which the bug had occurred. The optimal way to get this information is by including the output of PHP's ''phpinfo()'' function in your bug report by making a small test script like this: 
  <?php phpinfo(); ?>
 
-If you cannot send us the phpinfo() output, please include the information shown by the [[System_Info|System Info]] admin form as well as information about your browser.
+If you cannot send us the phpinfo() output, please include the information shown by the [[System Info]] admin form as well as information about your browser.
 
 ==General Guidelines==
 * Please create separate topics for separate issues. Please do not hijack discussions and please do not report unrelated issues in a single message!
