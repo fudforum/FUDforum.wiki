@@ -1,4 +1,4 @@
-Description of FUDforum table '''fud30_avatar'''. This table stores information about the forum's [[avatar]] galleries. For more information, see [[Avatar Manager]].
+Description of FUDforum table '''fud30_avatar'''. This table stores information about the forum's avatar galleries. For more information, see [[Avatar Manager]].
 
 == Fields ==
 {| class="wikitable sortable"
