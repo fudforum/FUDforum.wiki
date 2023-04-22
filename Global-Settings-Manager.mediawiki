@@ -1,4 +1,4 @@
-The '''Global Settings Manager''' admin control panel allows administrators to alter the various system settings of the forum. Pay careful attention to what you are doing while making changes on this control panel, since it is possible to break your forum by entering wrong values in certain places.
+The '''Global Settings Manager''' [[Administration|admin control panel]] allows administrators to alter the various system settings of the forum. Pay careful attention to what you are doing while making changes on this control panel, since it is possible to break your forum by entering wrong values in certain places.
 
 Due to the importance of this control panel there is basic help for every option on the control panel itself.
 
