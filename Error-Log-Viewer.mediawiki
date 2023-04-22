@@ -1,8 +1,8 @@
-The '''Error Log Viewer''' [[admin control panel]] shows all FUDforum's error log files, including:
+The '''Error Log Viewer''' [[Administration|admin control panel]] shows all FUDforum's error log files, including:
 * Forum error log
 * SQL error log
-* [[Newsgroup Manager|Newsgroup]] error log (from [[FUDforum 3.0.2]])
-* [[Mailing List Manager|Mailing list]] error log (from [[FUDforum 3.0.2]])
+* [[Newsgroup Manager|Newsgroup]] error log (from FUDforum 3.0.2)
+* [[Mailing List Manager|Mailing list]] error log (from FUDforum 3.0.2)
 
 Empty error logs will be suppressed and will not be shown.
 
