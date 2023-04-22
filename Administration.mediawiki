@@ -7,7 +7,9 @@ The following control panels are available:
 
 * [[Forum Dashboard]], the first screen of the Admin Control Panel.
 
+
 [ [[File Manager|Files]] ] [ [[SQL Manager|SQL]] ] [ [[Job Administration System|Jobs]] ]
+
 
 '''General Management:'''
 * [[Global Settings Manager]]
@@ -77,7 +79,6 @@ The following control panels are available:
 * [[Rebuild Search Index]]
 * [[Rebuild Messages]] <small>(previously: Compact Messages)</small>
 * [[Lock/Unlock Forum Files]]
-* [[MySQL Charset Changer]]
 
 '''Forum Data Management:'''
 * [[Make forum datadump]]
