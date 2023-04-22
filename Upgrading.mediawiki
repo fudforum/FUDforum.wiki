@@ -9,7 +9,7 @@ Any FUDforum 3.x release can be directly upgraded to the latest release.
 This section describes how FUDforum can be upgraded to a later release:
 
 ===Backup your forum===
-It is important to always backup both your database tables and files before upgrading your forum. Users can take a manual backup or simply use the [[Make forum datadump|forum datadump]] facility in the [[Admin Control Panel]].
+It is important to always backup both your database tables and files before upgrading your forum. Users can take a manual backup or simply use the [[Make forum datadump|forum datadump]] facility in the [[Administration|Admin Control Panel]].
 
 ===Sourcing the upgrade script===
 The upgrade script can be downloaded from https://sourceforge.net/projects/fudforum/files/. 
@@ -20,8 +20,8 @@ Expand the below section to learn how to build your own upgrade script (only for
 !Create your own upgrade script:
 |-
 |
-Alternatively, you can build your own upgrade script from the [[SVN]] repository (experienced users only). Here are the instructions:
- svn co https://fudforum.svn.sourceforge.net/svnroot/fudforum/trunk fudforum
+Alternatively, you can build your own upgrade script from the code  repository (experienced users only). Here are the instructions:
+ git clone https://github.com/fudforum/FUDforum.git
 
 Once the files are retrieved, run the following commands to create an upgrade script:
  cd fudforum
