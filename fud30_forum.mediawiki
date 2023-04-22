@@ -1,4 +1,4 @@
-Description of FUDforum table '''fud30_forum'''. This table contains information about the board's forums. For more information, see [[Forum Manager]].
+Description of FUDforum table '''fud30_forum'''. This table contains information about the board's forums. For more information, see [[Forum Management]].
 
 == Fields ==
 {| class="wikitable sortable"
