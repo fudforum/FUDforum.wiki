@@ -5,11 +5,11 @@ Description of FUDforum table '''fud30_attach'''. This table tracks files that a
 |-
 ! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
 |-
-| id || int(11) || NO || PRI ||  || auto_increment
+| id || int(11) || NO || PRI || - || auto_increment
 |-
-| location || varchar(255) || NO ||  ||  || Path to attachment on disk.
+| location || varchar(255) || NO || - || - || Path to attachment on disk.
 |-
-| original_name || varchar(255) || YES ||  ||  || Attachment's file name.
+| original_name || varchar(255) || YES || - || - || Attachment's file name.
 |-
 | owner || int(11) || NO || - || 0 || References [[fud30_users]].id.
 |-
