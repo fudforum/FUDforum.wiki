@@ -31,7 +31,7 @@ Where to insert the category, below or on top of all the other categories in the
 ==Available categories==
 Below the form there is a list of all the existing categories in the forum. This list contains links that allow
 you to
-[[#Edit-Category|edit the category]],
+[[Category-Management#Edit-Category|edit the category]],
 [[Category-Management#Delete|delete the category]],
 [[Category-Management#Change-Position|change its position in the category list]] and
 [[Category-Management#Edit-Forums|edit the forums inside this category]].
