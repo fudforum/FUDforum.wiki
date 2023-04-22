@@ -1,4 +1,5 @@
-Description of FUDforum [[table]] '''fud30_action_log'''. This table is used to log forum actions. For more information, see [[Action Log Viewer]].
+Description of FUDforum table '''fud30_action_log'''. This table is used to log forum actions. 
+For more information, see [[Action Log Viewer]].
 
 == Fields ==
 {| class="wikitable sortable"
