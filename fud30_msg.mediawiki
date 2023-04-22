@@ -49,7 +49,7 @@ Note that the message bodies are not stored in this table. Messages bodies will 
 |-
 | poll_cache || text || YES || - || - || Serialized poll values.
 |-
-| mlist_msg_id || varchar(100) || YES || MUL ||  || Mailing list or USENET [http://en.wikipedia.org/wiki/Message-ID Message-ID].<br /><small>Column should be renamed to ''''external_msg_id'''' in a future release.</small>
+| mlist_msg_id || varchar(100) || YES || MUL || - || Mailing list or USENET [http://en.wikipedia.org/wiki/Message-ID Message-ID].<br /><small>Column should be renamed to ''''external_msg_id'''' in a future release.</small>
 |-
 | msg_opt || int(11) || NO || - || 1 || Message options (see below).
 |-
