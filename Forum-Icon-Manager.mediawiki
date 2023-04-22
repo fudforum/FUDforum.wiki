@@ -4,4 +4,3 @@ Forum icons are images that the administrator can choose to display beside each 
 
 ==Also see==
 * [[Message Icon Manager]], control panel to manage message icons.
-* [[Icon]]s
