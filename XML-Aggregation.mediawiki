@@ -19,7 +19,7 @@ Examples:
 * file:///media/disk/feed2.xml
 * file://c:\web\feed.xml
 
-{{Warning|This feature does not support access through proxy servers that requires authentication. You will not be able to use it from behind a company firewall unless you explicitly allow access.}}
+This feature does not support access through proxy servers that requires authentication. You will not be able to use it from behind a company firewall unless you explicitly allow access.
 
 ===Forum===
 Articles imported from the feed will be imported into this forum. It is **highly recommended** that you setup a separate forum for each feed.
