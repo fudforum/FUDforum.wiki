@@ -1,4 +1,4 @@
-The '''Announcement Manager''' [[admin control panel]] allows the administrator to create global announcements that would appear in selected forums at the top of the topic listing.
+The '''Announcement Manager''' [[Administration|admin control panel]] allows the administrator to create global announcements that would appear in selected forums at the top of the topic listing.
 
 ==Add/ Edit Announcements ==
 
