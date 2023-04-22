@@ -15,5 +15,3 @@ To add new plugins, click on the ''upload'' link and use FUDforum's [[File Manag
 ==Also see==
 * [[Plugins]], information on how to develop new plugins.
 * [[:Category:Plugins|Plugin directory]], list of available plugins.
-
-[[Category:Admin Control Panel]]
