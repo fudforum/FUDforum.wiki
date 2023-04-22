@@ -51,7 +51,7 @@ Description of FUDforum table '''fud30_users'''. This table contains the forum's
 |-
 | time_zone || varchar(255) || NO || - || UTC || Time zone. <small>Changed default from ''America/Montreal'' to ''URC'' in FUDforum 3.0.2.</small>
 |-
-| birthday <s>bday</s> || CHAR(8) <s>int(11)</s> || YES || MUL || || User's date of birth (MMDDYYYY). <small>(Added in FUDforum 3.0.2). ''bday'' was removed in FUDforum 3.0.2.</small>
+| birthday <s>bday</s> || CHAR(8) <s>int(11)</s> || YES || MUL || - || User's date of birth (MMDDYYYY). <small>(Added in FUDforum 3.0.2). ''bday'' was removed in FUDforum 3.0.2.</small>
 |-
 | join_date || bigint(20) || NO || MUL || 0 || User's registration date.
 |-
@@ -139,7 +139,7 @@ Description of FUDforum table '''fud30_users'''. This table contains the forum's
 |-
 | fud30_users_i_jd || NOT UNIQUE || join_date || 1 || 
 |-
-| fud30_users_i_bd || NOT UNIQUE || birthday || 1 || <small>(Added in [[FUDforum 3.0.2]]).</small>
+| fud30_users_i_bd || NOT UNIQUE || birthday || 1 || <small>(Added in FUDforum 3.0.2).</small>
 |}
 
 == Options ==
