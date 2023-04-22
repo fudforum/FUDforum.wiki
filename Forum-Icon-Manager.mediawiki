@@ -1,4 +1,4 @@
-The '''Forum Icon Manager''' [[admin control panel]] allows the administrator to add and remove forum [[icon]]s.
+The '''Forum Icon Manager''' [[admin control panel]] allows the administrator to add and remove forum icons.
 
 Forum icons are images that the administrator can choose to display beside each forum that they create. These icons can be assigned to forums from the [[Forum_Management_System#Forum_Icon|Forum Manager]] admin control panel.
 
