@@ -1,4 +1,4 @@
-The '''PDF Generation Management''' [[admin control panel]] allows administrators to enable and configure the generation of PDF documents of topics for easy printing and other uses.
+The '''PDF Generation Management''' [[Administration|admin control panel]] allows administrators to enable and configure the generation of PDF documents of topics for easy printing and other uses.
 
 ==PDF Output Enabled==
 Whether or not to enable PDF output for your forum. Set to ''YES'' to enable the PDF feature or to ''NO'' to disable it.
