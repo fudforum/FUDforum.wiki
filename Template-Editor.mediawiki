@@ -43,7 +43,7 @@ The following, are the non-HTML template entities that can be found inside the t
 |-
 |}
 
-{{Note|If you edit the tmpl files manually you will also come across the '''{REF: template_file_name}''' tag. This tag tells the template compiler to include the source of the said file when generating the page you are editing. The compiler then will inline the file when it is generating this page.}}
+If you edit the tmpl files manually you will also come across the '''{REF: template_file_name}''' tag. This tag tells the template compiler to include the source of the said file when generating the page you are editing. The compiler then will inline the file when it is generating this page.
 
 To save your changes, click on the 'Save Changes' button, this will not only save your changes but also recompile the template putting the changes you've made live. So, that you will be able to see how those changes altered the layout of the page.
 
