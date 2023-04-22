@@ -2,7 +2,7 @@ The '''Forum Backup''' [[admin control panel]] allows the administrator to gener
 
 Note: Responsible forum administrators will not only backup their forums regularly, but also perform test restores after making changes or [[upgrading]] to newer versions of the forum.
 
-{{Alert|You cannot restore to a different version of the forum. You may want to save a copy of the install script with your backup files.}}
+'''IMPORTANT:''' You cannot restore to a different version of the forum. You may want to save a copy of the install script with your backup files.
 
 ==Configuration options==
 
