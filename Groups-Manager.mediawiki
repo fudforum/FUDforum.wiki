@@ -8,7 +8,6 @@ By default FUDforum automatically will create a group for every forum that is cr
 
 In addition FUDforum also has two global groups, '''Global Anonymous Access''' and '''Global Registered Access''', the group serve a special purpose of defining the default permissions for special ''anonymous'' and ''registered'' users, who's permissions define the actions those users may perform.
 
-{{anchor|Global Groups}}
 '''Example: Global Groups -'''
 
 Lets say that you do not wish to give the anonymous users the ability to read messages inside any new forums you create. You can do this by modifying the permissions for the anonymous user in every automatically generated group created for new forums. This is obviously rather awkward and inconvenient especially on large forums.
@@ -35,7 +34,6 @@ Beside each group there is a list of permissions, the permissions which are set 
 
 If a particular permission is set to inherit, then this permission will be retrieved from the group who's permissions the current group inherits.
 
-{{anchor|Permission Inheritance}}
 '''Example: Permission Inheritance -'''
 
 Lets suppose there is a group 'Group A', which allows the group manager to control the 'Visible','Read' and 'Post' permissions. There is also  group 'Group B', which inherits 'Visible' and 'Read' permissions from 'Group A'.
@@ -48,7 +46,7 @@ The inheritance option is particularly useful if you are creating many similar g
 
 Beside each group there is a 'Manage Leaders' link, which would allow the administrator to add and remove group leaders. The list of current group leaders is also listed beside each group.
 
-{{Tip|If you do not know the exact login of the user you wish to make a leader, enter a partial login and the list of matches will be presented to you.}}
+If you do not know the exact login of the user you wish to make a leader, enter a partial login and the list of matches will be presented to you.
 
 ==Adding and Editing Groups==
 
@@ -66,7 +64,7 @@ Controls the resources (forums) that the group permissions will be applied to, i
 
 Groups can inherit permissions from other groups, this allows you to select from which group, the current group should inherit it's permissions from.
 
-{{Tip|An example of how permission inheritance works can be found [[#Permission Inheritance|here]].}}
+An example of how permission inheritance works can be found [[#Permission Inheritance|here]].
 
 ===Anonymous and Registered Masks===
 
