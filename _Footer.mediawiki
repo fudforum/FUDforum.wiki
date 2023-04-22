@@ -1,0 +1,5 @@
+<small>
+[
+[https://github.com/fudforum/FUDforum/wiki Home]
+]
+</small>
