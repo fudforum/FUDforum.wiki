@@ -1,4 +1,4 @@
-The '''XML Syndication Manager''' [[admin control panel]] allows administrators to enable and configure XML feeds for their forums. [[FUDforum 2.8.1]] and below only supports RDF syndication. Starting with [[FUDforum 3.0.0|version 3.0.0]], FUDforum supports RDF, RSS2 and ATOM feeds.
+The '''XML Syndication Manager''' [[Administration|admin control panel]] allows administrators to enable and configure XML feeds for their forums. FUDforum 2.8.1 and below only supports RDF syndication. Starting with version 3.0.0, FUDforum supports RDF, RSS2 and ATOM feeds.
 
 ==Configuration options==
 ===XML Feed Enabled===
