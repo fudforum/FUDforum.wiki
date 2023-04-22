@@ -164,7 +164,7 @@ This page is meant for developers to see what '''binary values''' are in use for
 |-
 | DISABLE_AUTOCOMPLETE || 256 || If disabled the browser will not attempt to 'remember' the values for the login form.
 |-
-| NNTP_MIME_POSTS || 512 || Format forum messages as [http://en.wikipedia.org/wiki/MIME MIME] encoded posts before sending them to a newsgroup. If disabled, messages will be [http://en.wikipedia.org/wiki/Uuencoding UUencoded]. <s>Was ''APACHE_PUTENV'' prior to [[FUDforum 3.0.2]]</s>.
+| NNTP_MIME_POSTS || 512 || Format forum messages as [http://en.wikipedia.org/wiki/MIME MIME] encoded posts before sending them to a newsgroup. If disabled, messages will be [http://en.wikipedia.org/wiki/Uuencoding UUencoded]. <s>Was ''APACHE_PUTENV'' prior to FUDforum 3.0.2</s>.
 |- 
 | EDIT_AFTER_REPLY || 1024 || If enabled, users will be able to edit their own posts, even after someone replied to it. Disable to prevent users from changing questions that are already answered.
 |-
@@ -190,19 +190,19 @@ This page is meant for developers to see what '''binary values''' are in use for
 |-
 | UPDATE_GEOLOC_ON_LOGIN || 2097152 || If enabled then user's country (name and flag) will be updated each time they login. This option depends on Geo Location being enabled.
 |-
-| PLUGINS_ENABLED || 4194304 || Enable/disable forum plugins. Plugins are typically created by third-party developers to extended the default capabilities of FUDforum. Introduced in [[FUDforum 2.8.1|2.8.1]].
+| PLUGINS_ENABLED || 4194304 || Enable/disable forum plugins. Plugins are typically created by third-party developers to extended the default capabilities of FUDforum. Introduced in 2.8.1.
 |-
-| QUICK_REPLY_ENABLED || 8388608 || Enable/disable the forum's quick reply feature. Introduced in [[FUDforum 3.0.0|3.0.0]].
+| QUICK_REPLY_ENABLED || 8388608 || Enable/disable the forum's quick reply feature. Introduced in 3.0.0.
 |-
-| QUICK_REPLY_DISPLAY || 16777216 || Quick reply display mode: collapsed or expanded. Introduced in [[FUDforum 3.0.0|3.0.0]].
+| QUICK_REPLY_DISPLAY || 16777216 || Quick reply display mode: collapsed or expanded. Introduced in 3.0.0.
 |-
-| GRAPHICAL_TURING || 33554432 || Use a graphical captcha instead of a text captcha (only if your PHP has GD support). Introduced in [[FUDforum 3.0.0|3.0.0]].
+| GRAPHICAL_TURING || 33554432 || Use a graphical captcha instead of a text captcha (only if your PHP has GD support). Introduced in 3.0.0.
 |-
-| THREAD_DUP_CHECK || 67108864 || Check to ensure users do no post duplicate topics. Introduced in [[FUDforum 3.0.0|3.0.0]].
+| THREAD_DUP_CHECK || 67108864 || Check to ensure users do no post duplicate topics. Introduced in 3.0.0.
 |-
-| CALENDAR_ENABLED || 134217728 || Enable/disable the forum's calendar. Introduced in [[FUDforum 3.0.1|3.0.1]].
+| CALENDAR_ENABLED || 134217728 || Enable/disable the forum's calendar. Introduced in 3.0.1.
 |-
-| CALENDAR_SHOW_BIRTHDAYS || 268435456 || Show birthdays on the forum's calendar. Introduced in [[FUDforum 3.0.2|3.0.2]].
+| CALENDAR_SHOW_BIRTHDAYS || 268435456 || Show birthdays on the forum's calendar. Introduced in 3.0.2.
 |-
 | FORUM_DEBUG || 536870912 || Detailed logging.
 |-
@@ -216,9 +216,9 @@ This page is meant for developers to see what '''binary values''' are in use for
 |-
 ! Option !! Value !! Description
 |-
-| ALLOW_LOGIN_CHANGE || 1 || Allow users to change their own logins. Disable if you authenticate users externally (i.e. via a plugin). Introduced in [[FUDforum 3.0.2|3.0.2]].
+| ALLOW_LOGIN_CHANGE || 1 || Allow users to change their own logins. Disable if you authenticate users externally (i.e. via a plugin). Introduced in 3.0.2.
 |-
-| ALLOW_PASSWORD_RESET || 2 || Allow users to reset their own passwords. Introduced in [[FUDforum 3.0.2|3.0.2]].
+| ALLOW_PASSWORD_RESET || 2 || Allow users to reset their own passwords. Introduced in 3.0.2.
 |-
 | KARMA || 4 || Enable karma / user reputation system. If enabled, member can upvote or downvote other members.
 |-
