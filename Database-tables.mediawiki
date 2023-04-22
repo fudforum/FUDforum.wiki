@@ -1,7 +1,7 @@
 Here is a list of '''FUDforum's database tables'''.
 They may come in handy when you want to create special reports (with a report writer tool) or just to understand what data FUDforum stores in its tables.
 
-{{Note|Please note that '''fud30_''' is a table prefix. The tables in your database may have a different prefix (configured during [[installation]]).|40%|right}}
+Please note that '''fud30_''' is a table prefix. The tables in your database may have a different prefix (configured during [[installation]]).
 
 * [[fud30_action log]]
 * [[fud30_ann forums]]
