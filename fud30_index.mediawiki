@@ -6,7 +6,7 @@ Description of FUDforum table '''fud30_index'''. This table is used to index wor
 ! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
 |-
 |-
-| <s>id</s> || <s>int(11)</s> || <s>NO</s> || <s>PRI</s> ||  || <s>auto_increment</s> (removed in FUDforum 3.0.2)
+| <s>id</s> || <s>int(11)</s> || <s>NO</s> || <s>PRI</s> || - || <s>auto_increment</s> (removed in FUDforum 3.0.2)
 |-
 | word_id || int(11) || NO || MUL || 0 || References [[fud30_search]].id.
 |-
