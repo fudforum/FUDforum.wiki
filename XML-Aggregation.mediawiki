@@ -1,4 +1,4 @@
-The '''XML Aggregation''' [[admin control panel]] allows administrators to load XML feeds as posts into a designated forum - similar to the [[Newsgroup Manager|USENET]] and [[Mailing List Manager|Mailing List]] loading features offered. This allows administrators to aggregate content from various sources, backup their blog posts or even replicate posts between forums. Features:
+The '''XML Aggregation''' [[Administration|admin control panel]] allows administrators to load XML feeds as posts into a designated forum - similar to the [[Newsgroup Manager|USENET]] and [[Mailing List Manager|Mailing List]] loading features offered. This allows administrators to aggregate content from various sources, backup their blog posts or even replicate posts between forums. Features:
 * Importing of ATOM, RSS2 and RDF feeds are supported. 
 * The forum will automatically track posts (subsequent loads will only import new articles). 
 * An optional signature can be appended to articles to credit the source.
@@ -37,7 +37,7 @@ When importing articles, should the articles posted by users who cannot be match
 If this option is enabled the forum will try to determine if an article is a '''reply'''  by comparing it's subject to subjects of existing messages in the forum. Enable this when you syndicate threaded discussions from a forum or mailing list.
 
 ===Allow HTML in XML Feeds===
-If enabled, HTML contained within XML feeds that are imported will not be stripped. This field was added in [[FUDforum 3.0.3]].
+If enabled, HTML contained within XML feeds that are imported will not be stripped. This field was added in FUDforum 3.0.3.
 **only recommended for trusted feeds**
 
 ===Post Signature===
