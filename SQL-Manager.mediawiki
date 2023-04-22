@@ -36,4 +36,4 @@ List the 10 largest database tables (MySQL only):
  ORDER BY data_length+index_length DESC LIMIT 10;
 
 == Also see ==
-* [[Tables]], a list of the forum's database tables.
+* [[Database Tables]], a list of the forum's database tables.
