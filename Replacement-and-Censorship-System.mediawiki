@@ -19,7 +19,7 @@ will be converted to:
 
 Perl Regex will use a perl regular expression library to perform a replacement on a text or a text mask. This, although slower than str_replace, allows for much more powerful and sophisticated text manipulation.
 
-{{Note|This functionality uses PHP's PECL library and utilize the ''preg_replace'' function. PHP's documentation of this function and its capabilities and syntax can be found [http://www.php.net/manual/en/function.preg-replace.php here].}}
+This functionality uses PHP's PECL library and utilize the ''preg_replace'' function. PHP's documentation of this function and its capabilities and syntax can be found [http://www.php.net/manual/en/function.preg-replace.php here].
 
 Lets say, you want to replace all words containing the string 'spoon' with 'fork'. Clearly you cannot use [[#String_Replace|String Replace]] for this because it would not replace the entire word but only the 'spoon' part. For this purpose you need to use the power of regular expressions.
 
