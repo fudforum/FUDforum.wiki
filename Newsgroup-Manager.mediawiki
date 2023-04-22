@@ -1,4 +1,4 @@
-The '''Newsgroup Manager''' [[admin control panel]] allows the administrator to define newsgroup rules that allow FUDforum to archive messages from a newsgroup as well as allow the forum's own messages to be sent to the newsgroup.
+The '''Newsgroup Manager''' [[Administration|admin control panel]] allows the administrator to define newsgroup rules that allow FUDforum to archive messages from a newsgroup as well as allow the forum's own messages to be sent to the newsgroup.
 
 FUDforum will store the Message-ID for messages imported from a newsgroup. Forum replies to these messages will go back to the same thread when pushed out to the newsgroup. Messages originating from the forum will not have a Message-ID when pushed out to the newsgroup. However, when they are re-encountered during import, the forum will capture and store their Message-ID's in the database.
 
@@ -94,7 +94,7 @@ The following is a sample crontab that will import messages from a newsgroup ass
 When you import multiple newsgroups, ensure they don't all start at the same time!
 
 == Troubleshooting ==
-Please monitor the [[Error Log Viewer]] for problems ([[FUDforum 3.0.2]] and later releases). Users running older releases can view the ''errors/.nntp/error_log'' file for problems (this file was moved to ''errors/nntp_errors'' in 3.0.2).
+Please monitor the [[Error Log Viewer]] for problems (FUDforum 3.0.2 and later releases). Users running older releases can view the ''errors/.nntp/error_log'' file for problems (this file was moved to ''errors/nntp_errors'' in 3.0.2).
 
 Also note that invalid messages that could not be loaded will be copied to the forum's ''errors/.mlist/'' directory.
 
