@@ -75,7 +75,7 @@ E-mail address to use as the "From" address when sending messages to the mailing
 |-
 |}
 
-This option is available starting from [[FUDforum 3.0.3]].
+This option is available starting from FUDforum 3.0.3.
 
 ===Subject Mangling (optional)===
 Some mailing list prepends a special string to the subject of every message so that it is easy to identify the messages coming from the mailing list. In the forum environment those are quite useless, this option allows administrator to specify a regular expression that will be applied to the subject, allowing the administrator to change and/or filter certain strings from the subject.
