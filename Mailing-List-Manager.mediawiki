@@ -1,4 +1,4 @@
-The '''Mailing List Manager''' [[admin control panel]] allows the administrator to define mailing list rules that allow FUDforum to archive messages from a [http://en.wikipedia.org/wiki/Mailing_list mailing list] as well as allow the forum's own messages to be sent to the mailing list.
+The '''Mailing List Manager''' [[Administration|admin control panel]] allows the administrator to define mailing list rules that allow FUDforum to archive messages from a [http://en.wikipedia.org/wiki/Mailing_list mailing list] as well as allow the forum's own messages to be sent to the mailing list.
 
 ==Configure a new mailing list==
 Enter the following fields to configure a new mailing list and click on the "Add Mailing List Rule" button when done: 
@@ -26,8 +26,8 @@ Is this a POP3 or IMAP mailbox? Pick TLS for Transport Layer Security or SSL to 
 * IMAP
 * POP3, TLS mode
 * IMAP, TLS mode
-* POP3, SSL mode or Pop3s (added in [[FUDforum 3.0.2]])
-* IMAP, SSL mode (added in [[FUDforum 3.0.2]])
+* POP3, SSL mode or Pop3s (added in FUDforum 3.0.2)
+* IMAP, SSL mode (added in FUDforum 3.0.2)
 
 ===Forum===
 Choose a forum, which will be associated with this particular mailing list, meaning that messages from the mailing list will be imported into this forum.
