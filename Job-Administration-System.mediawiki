@@ -1,8 +1,8 @@
-The '''Job Manager''' [[admin control panel]] can be used to ''schedule'' or ''run ad hoc tasks'' like taking backups, running consistency checks, generating sitemaps, importing messages from a mailing list, USENET groups or XML Feeds. It can also be used to view output log files.
-
-This control panel was introduced with [[FUDforum 3.0.0]]. The scheduling capability was added in [[FUDforum 3.0.2]]. 
+The '''Job Manager''' [[Administration|admin control panel]] can be used to ''schedule'' or ''run ad hoc tasks'' like taking backups, running consistency checks, generating sitemaps, importing messages from a mailing list, USENET groups or XML Feeds. It can also be used to view output log files.
 
 The use of this control panel is ''completely optional'' and jobs can still be scheduled from your system's job scheduler. The intention is to schedule the forum's ''cron.php'' once during setup. After that various tasks can be scheduled, de-scheduled and managed via the forum's ACP.
+
+This control panel was introduced with FUDforum 3.0.0. The scheduling capability was added in FUDforum 3.0.2.
 
 == Scheduling cron.php ==
 For scheduling to work you need to configure your system's job scheduler (cron) to run ''cron.php'' repeatedly (say, for example every 1 minute). After that, you can schedule tasks from this control panel. 
