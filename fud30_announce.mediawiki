@@ -15,7 +15,7 @@ Description of FUDforum table '''fud30_announce'''. This table stores informatio
 |-
 | text || text || NO || - || - || Body of announcement.
 |-
-| ann_opt || int(11) || NO ||  || 0 || Announcement options. Added in [[FUDforum 3.0.3]].
+| ann_opt || int(11) || NO || - || 0 || Announcement options. Added in FUDforum 3.0.3.
 |}
 
 == Keys ==
