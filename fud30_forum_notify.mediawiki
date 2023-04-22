@@ -6,7 +6,7 @@ Description of FUDforum table '''fud30_forum_notify'''. This table is used to tr
 ! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
 |-
 |-
-| <s>id</s> || <s>int(11)</s> || <s>NO</s> || <s>PRI</s> ||  || <s>auto_increment</s>. Removed from [[FUDforum 3.0.3]].
+| <s>id</s> || <s>int(11)</s> || <s>NO</s> || <s>PRI</s> ||  || <s>auto_increment</s>. Removed from FUDforum 3.0.3.
 |-
 | user_id || int(11) || NO || MUL || 0 || References [[fud30_users]].id.
 |-
