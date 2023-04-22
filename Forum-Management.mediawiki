@@ -70,7 +70,7 @@ A list of forums in the particular category is presented at the bottom of the pa
 Edit the forum options and properties.
 
 ===Delete===
-Clicking this link will delete the forum. Deletion is not permanent and will move the forum into a "recycle bin". For details, see [[Orphaned Forums]].
+Clicking this link will delete the forum. Deletion is not permanent and will move the forum into a "recycle bin". For details, see [[Deleted Forums|Orphaned Forums]].
 
 ===Move===
 This option allows the administrator to move a forum from its current category to a different category.
