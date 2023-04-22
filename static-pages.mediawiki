@@ -1,6 +1,6 @@
 The '''Static Page Manager''' admin control panel allows administrators to define content pages, for example, to quickly add a "Contacts" or "About Us" page.
 
-Please note that new pages will not automatically appear on the menu. To make pages visible, create a redirect forum (see [[Forum Manager]]) or edit your templates to insert the link to the page.
+Please note that new pages will not automatically appear on the menu. To make pages visible, create a redirect forum (see [[Forum Management|Forum Manager]]) or edit your templates to insert the link to the page.
 
 The Static Page Manager was introduced with FUDforum release 3.0.3.
 
