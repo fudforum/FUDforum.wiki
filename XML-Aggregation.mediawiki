@@ -80,7 +80,7 @@ The following is a sample crontab that will import messages from a feed associat
 
  */30 * * * * /home/forum/forum/scripts/xmlagg.php 1
 
-{{Note|When you import multiple feeds, please ensure they don't all start at the same time!}}
+When you import multiple feeds, please ensure they don't all start at the same time!
 
 == Troubleshooting ==
 If you use cron (or any other system scheduler for that matter), ensure you write the errors somewhere. For example, append this to the crontab line:
