@@ -1,4 +1,4 @@
-The '''Geolocation Management''' [[admin control panel]] allows administrators to upload a CSV database containing the ''IP-range to country'' associations required by FUDforum's geolocation feature. The import process usually takes a few minutes, depending on the file size.
+The '''Geolocation Management''' [[Administration|admin control panel]] allows administrators to upload a CSV database containing the ''IP-range to country'' associations required by FUDforum's geolocation feature. The import process usually takes a few minutes, depending on the file size.
 
 ==Uploading the geolocation database==
 
