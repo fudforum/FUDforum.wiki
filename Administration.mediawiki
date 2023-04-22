@@ -37,7 +37,7 @@ The following control panels are available:
 * [[XML Aggregation]]
 
 '''User Management:'''
-* [[Moderator/User Manager]]
+* [[User Manager]]
 ** [[Account Approval]]
 ** [[Add User]]
 ** [[Merge Users]]
