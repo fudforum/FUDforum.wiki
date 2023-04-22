@@ -1,4 +1,4 @@
-The '''Custom Dictionary Spell Checker''' [[admin control panel]] allows administrators to add new words to the dictionary that will be used in addition to the native pspell/aspell dictionaries.
+The '''Custom Dictionary Spell Checker''' [[Administration|admin control panel]] allows administrators to add new words to the dictionary that will be used in addition to the native spell dictionaries.
 
 Enter one word per line and click ''Add Words'' when done.
 
