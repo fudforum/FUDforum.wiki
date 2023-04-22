@@ -1,3 +1,4 @@
+[[https://github.com/fudforum/FUDforum/raw/master/install/www_root/images/fudlogo.gif]]
 '''Welcome to the FUDforum wiki!'''
 
 FUDforum (Fast Uncompromising Discussion Forum) is a free and open source web discussion forum released under the GPL (version 2) license that is written in PHP and can be used on virtually any operating system. FUDforum combines an extensive feature set while maintaining the ability to generate forum web pages extremely fast. The forum includes i18n and templating support allowing for a complete customization of its output as well as a very capable group based permission system. FUDforum can also act as a Mailing List Manager, USENET newsreader and even an XML Feed Aggregator. This will allow you to build an instant community and consolidate all your messages into a single system.
@@ -13,7 +14,7 @@ Here are some of the '''core features''' offered by FUDforum:
 * Full template support with a FAST template compiler.
 * Powerful groups management system, which allows fine grained control over forum's resources.
 * Private Messaging system, with post tracking & buddy lists
-* Built in spell checker (using the pspell library)
+* Built in spell checker (using the enchant library)
 * Ability to use BBcode, HTML or Plain Text inside posts, configurable by the admin
 * Administrator definable ranks for the users bases on number of posts as well as assign an unlimited number of custom tags to individual users
 * 3 types of user avatars
