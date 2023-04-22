@@ -1,4 +1,4 @@
-Description of FUDforum [[table]] '''fud30_ann_forums'''. This table maps announcements with forums where they should be displayed. 
+Description of FUDforum table '''fud30_ann_forums'''. This table maps announcements with forums where they should be displayed. 
 For more information, see [[Announcement Manager]].
 
 == Fields ==
