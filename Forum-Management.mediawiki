@@ -1,4 +1,4 @@
-The '''Forum Management''' [[admin control panel]] allows the administrator to manage forums that are assigned to a particular category. This includes adding/removing controls, ability to move a forum to a different category, as well as changing the display order of the forum.
+The '''Forum Management''' [[Administration|admin control panel]] allows the administrator to manage forums that are assigned to a particular category. This includes adding/removing controls, ability to move a forum to a different category, as well as changing the display order of the forum.
 
 ==Create/ edit forum ==
 The first item on the Forum Manager page is a form that allows the administrator to add and edit forums. When a forum is being edited the forum's settings will be pulled into the form for ease of editing.
@@ -11,7 +11,7 @@ Forum's description, this text will be shown right below the forum name.
 The description can contain raw HTML.
 
 ===External redirect===
-Enter a URL if this is a virtual or redirect forum that points to a different internal or external location. This field should normally be left empty. This feature was introduced with [[FUDforum 2.8.1|FUDforum release 2.8.1]].
+Enter a URL if this is a virtual or redirect forum that points to a different internal or external location. This field should normally be left empty. This feature was introduced with FUDforum release 2.8.1.
 
 If the forum already contains messages, they will be "hidden" (not removed) and will re-appear if the URL is removed. Handy if you need to "take a forum down" for maintenance.
 
