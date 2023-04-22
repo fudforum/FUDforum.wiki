@@ -1,4 +1,4 @@
-<img src="https://github.com/fudforum/FUDforum/raw/master/install/www_root/images/fudlogo.gif" width="100px">
+<img src="https://github.com/fudforum/FUDforum/raw/master/install/www_root/images/fudlogo.gif" width="100">
 * [[Home|Introduction]]
 * [[Features]]
 * [[Installation]]
