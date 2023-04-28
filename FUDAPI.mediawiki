@@ -2,6 +2,8 @@
 
 To use the API, include the ''fudapi.inc.php'' script into your project. This script can be found inside the forum's ''scripts/'' directory. You may need to modify the top of the fudapi.inc.php file to reference the correct location of ''GLOBALS.php''. Once you've included the file you can just use the functions found within.
 
+__TOC__ 
+
 ==Functions==
 This API provides the following functions:
 
