@@ -1,5 +1,7 @@
 This category contains articles related to FUDforum's Development. Intended audience is users who want to help developing new features, patches, or that want to follow the development activity. Users who just want to install and use FUDforum can ignore the below information. 
 
+* [[FUDAPI]]
+* [[Login integration]]
 * [[Database tables]]
 * [[Binary options]]
 
