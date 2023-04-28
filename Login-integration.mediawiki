@@ -20,7 +20,7 @@ Log a user into the forum.
 Return session id.
 
 === external_fud_status ===
-Register what the user is busy doing in the forum's iSpy action list. This function was introduced with [[FUDforum 3.0.1]].
+Register what the user is busy doing in the forum's iSpy action list.
 
  void external_fud_status  ( char $action )
 
