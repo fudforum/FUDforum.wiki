@@ -1,4 +1,4 @@
-The '''Moderator/User Manager''' [[admin control panel]] allows administrators (and account moderators) to manage users as well as assign and/or remove moderation permission from users.
+The '''Moderator/User Manager''' [[Administration|admin control panel]] allows administrators (and account moderators) to manage users as well as assign and/or remove moderation permission from users.
 
 ==Choosing a User==
 
