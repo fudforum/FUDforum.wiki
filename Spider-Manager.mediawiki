@@ -1,4 +1,4 @@
-The '''Spider Manager''' admin control panel allows administrators to define and auto-login or block the spiders, bots and crawlers that are typically used by search engines to index your site.
+The '''Spider Manager''' [[Administration|admin control panel]] allows administrators to define and auto-login or block the spiders, bots and crawlers that are typically used by search engines to index your site.
 
 ==Add/ Edit Spider==
 ===Bot name===
