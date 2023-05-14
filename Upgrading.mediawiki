@@ -1,7 +1,8 @@
 '''FUDforum is easily upgradeable''' to the next stable or development release via an upgrade wizard that can be freely downloaded from FUDforum's website. 
 
 == Upgrade path==
-Any FUDforum 2.x release can be directly upgraded to version 3.0 (no intermediate steps required). However, to be able to upgrade to 3.x versions, you will be required to first upgrade to 3.0.
+Any FUDforum 2.x release can be directly upgraded to version 3.0 (no intermediate steps required).
+However, to be able to upgrade to 3.x versions, you will be required to first upgrade to 3.0.
 
 Any FUDforum 3.x release can be directly upgraded to the latest release.
 
@@ -9,7 +10,7 @@ Any FUDforum 3.x release can be directly upgraded to the latest release.
 This section describes how FUDforum can be upgraded to a later release:
 
 ===Backup your forum===
-It is important to always backup both your database tables and files before upgrading your forum. Users can take a manual backup or simply use the [[Make forum datadump|forum datadump]] facility in the [[Administration|Admin Control Panel]].
+It is important to always backup both your database tables and files before upgrading your forum. Users can take a manual backup (database and files) or simply use the [[Make forum datadump|forum datadump]] facility in the [[Administration|Admin Control Panel]].
 
 ===Sourcing the upgrade script===
 The upgrade script can be downloaded from https://sourceforge.net/projects/fudforum/files/. 
