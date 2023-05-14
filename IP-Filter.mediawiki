@@ -1,4 +1,4 @@
-The '''IP Filter''' [[admin control panel]] allows the administrator to block people with a matching ip address' from posting messages on the forum.
+The '''IP Filter''' [[Administration|admin control panel]] allows the administrator to block people with a matching ip address' from posting messages on the forum.
 
 The IP address can be entered in 2 ways:
 
