@@ -1,4 +1,4 @@
-The '''E-mail Filter''' [[admin control panel]] allows the administrator to <u>block</u> people with a matching E-mail address from ''posting'' messages on the forum. It would also prevent people who's E-mail matches the filter, from ''registering'' on the forum.
+The '''E-mail Filter''' [[Administration|admin control panel]] allows the administrator to <u>block</u> people with a matching E-mail address from ''posting'' messages on the forum. It would also prevent people who's E-mail matches the filter, from ''registering'' on the forum.
 
 Internally, this function uses [http://php.net/manual/en/function.preg-match.php preg_match()] to evaluate the regular expression. One can use a standard ''Negative Look Ahead'' regex to only allow certain E-mail addresses and block all others.
 
