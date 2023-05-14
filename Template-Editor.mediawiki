@@ -1,4 +1,4 @@
-The '''Template Editor''' [[admin control panel]] allows the administrator to customize and change the appearance of their forum in its entirety.
+The '''Template Editor''' [[Administration|admin control panel]] allows the administrator to customize and change the appearance of their forum in its entirety.
 
 When you access the template editor you are presented with a form that allows you to choose for which theme and language you are editing the templates for.
 
