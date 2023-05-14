@@ -76,7 +76,7 @@ Allows the administrator to specify whether or not this theme is enabled. If the
 
 == Create Template Set ==
 
-The next form, 'Create Template Set', allows the administrator to create a new template set that later can be selected from the [[#Template_Set|Theme Option]] inside the theme editor.
+The next form, 'Create Template Set', allows the administrator to create a new template set that later can be selected from the [[#Template Set|Theme Option]] inside the theme editor.
 
 To create a new template set, simply enter the name you wish to assign to the theme into the text box and click on the 'Create' button.
 

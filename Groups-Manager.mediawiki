@@ -22,13 +22,13 @@ Resources describe various things that the group system can control the permissi
 
 It's possible to have a group control multiple resources.
 
-'''It's possible to have resource conflicts, for example giving two groups control of the same resource. This isn't a problem for the group system as it will try to intelligently resolve the situation, see [[#Resolving_Conflicts|Resolving Conflicts]]'''
+'''It's possible to have resource conflicts, for example giving two groups control of the same resource. This isn't a problem for the group system as it will try to intelligently resolve the situation, see [[#Resolving Conflicts|Resolving Conflicts]]'''
 
 ==Group Leaders==
 
 Group Leaders are users who have the ability to add other users to groups and control their permissions, When adding other users to a group using the group manager control form they are able to specify the permissions of the user they are adding. However, a group leader can never give a user a permission for something that he himself is unable to do.
 
-'''It's possible to have group leader conflicts, this shouldn't be a problem for the forum as it will try to intelligently resolve the situation see [[#Resolving_Conflicts|Resolving Conflicts]]'''
+'''It's possible to have group leader conflicts, this shouldn't be a problem for the forum as it will try to intelligently resolve the situation see [[#Resolving Conflicts|Resolving Conflicts]]'''
 
 Beside each group there is a list of permissions, the permissions which are set to 'Yes' can be assigned or removed by the group leaders from the users in the group.
 

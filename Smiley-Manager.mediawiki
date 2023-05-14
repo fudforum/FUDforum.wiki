@@ -42,6 +42,6 @@ The image will still be on the server, so that messages which use it will not ha
 
 ==Change Position Link==
 
-Clicking this link will allow the administrator to change the position of the smiley. Normally the smilies are displayed in the order they are added in to the system. This is important if you have more smilies then you want to display shortcuts to on the post forms as defined by the [[Global_Settings_Manager#Maximum_Smilies_Shown|Maximum Smilies Shown]] option in the global control panel.
+Clicking this link will allow the administrator to change the position of the smiley. Normally the smilies are displayed in the order they are added in to the system. This is important if you have more smilies then you want to display shortcuts to on the post forms as defined by the [[Global Settings Manager#Maximum Smilies Shown|Maximum Smilies Shown]] option in the Global Settings Manager.
 
 If that is the case only the first 'Maximum Smilies Shown' number of smilies will be shown on the post form and for the rest the user will need to click on a special link.

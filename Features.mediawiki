@@ -4,7 +4,7 @@
 Unlike many forum packages, we have SEO built right into our system, with SEO friendly URLs without question marks, and URLs that match the title of the forum posts.  You just need to follow the instructions in the FAQ to enable the SEO features.
 
 ==Spell Checker==
-FUDforum supports a fully functional spell checker, that [[Global_Settings_Manager#Spell_Checker|if enabled]] would allow forum users to spell check their messages before posting.
+FUDforum supports a fully functional spell checker, that [[Global Settings Manager#Spell Checker|if enabled]] would allow forum users to spell check their messages before posting.
 
 The spell checker utilizes PHP's Pspell library and supports multiple languages.
 
@@ -24,24 +24,24 @@ This system also includes support for "group managers" who have the ability to m
 
 The Group Management is done via two control panels. The first control panel is the [[Groups_Manager|administrative group manager]], which allows administrator(s) to add/remove groups as well as assign group managers and specify what permissions the group managers can assign and/or take away. This control panel also allows the administrator to make groups inherit permissions from other groups, which eliminates the need to specify new permission every time for similar groups.
 
-The second control panel, the [[Moderation#User_Group_Management|user group manager]], which allows the group manager(s) and the administrator(s) to add and remove users from a group as well as set permissions for individual users. It can be a accessed via a link available to all Administrators and Group Managers on most forum pages.
+The second control panel, the [[Moderation#User Group Management|user group manager]], which allows the group manager(s) and the administrator(s) to add and remove users from a group as well as set permissions for individual users. It can be a accessed via a link available to all Administrators and Group Managers on most forum pages.
 
 ==Private Messaging==
-FUDforum includes a private messaging (PM) system that [[Global_Settings_Manager#Private_Messaging|if enabled]] via the [[Global_Settings_Manager|global control panel]] allows forum members to send private messages to one another.
+FUDforum includes a private messaging (PM) system that [[Global Settings Manager#Private Messaging|if enabled]] via the [[Global Settings Manager]] allows forum members to send private messages to one another.
 
 The private messaging system supports forwarding, the ability to send a message to multiple users and reply notifications. If allowed by the administrator, the users may also attach one or more files to their private messages. Just like in a mail client the sent messages are stored in a special folder, 'sent', so that the user can easily refer back to them if the need arises. There is also a 'drafts' folder where the user can keep their unfinished messages.
 
-Via the [[Global_Settings_Manager#Private_Messaging|private messaging controls]] administrator(s) can specify what features the users may use inside their private messages, as well as the amount messages the users can keep in their PM folders.
+Via the [[Global Settings Manager#Private Messaging|private messaging controls]] administrator(s) can specify what features the users may use inside their private messages, as well as the amount messages the users can keep in their PM folders.
 
 ==File Attachments==
-If permitted by the administrator, users may attach files to their forum and private messages. The amount of files that the user can attach as well as their maximum size can be defined by the administrator on a forum by forum basis via the [[Forum Management|forum control panel]]. The ability to attach files to private messages can be defined by the administrator via the [[Global_Settings_Manager#Private_Messaging|private messaging system controls]].
+If permitted by the administrator, users may attach files to their forum and private messages. The amount of files that the user can attach as well as their maximum size can be defined by the administrator on a forum by forum basis via the [[Forum Management|forum control panel]]. The ability to attach files to private messages can be defined by the administrator via the [[Global Settings Manager#Private Messaging|private messaging system controls]].
 
 In addition to specifying the size and the quantity limits the administrator may also indicate what file types can be attached to the messages using the [[File_Filter|file attachment control panel]]. The attached files will be matched against the [[MIME Management System|FUDforum MIME listing]] so that (1) a proper file icon can be assigned to the file, (2) the file download form can send the proper header to the browser, and (3) the browser can interpret the file properly.
 
-It is also possible to restrict certain users from being able to attach files or only allow certain users to attach files using the [[Moderation#User_Group_Management|group management system]].
+It is also possible to restrict certain users from being able to attach files or only allow certain users to attach files using the [[Moderation#User Group Management|group management system]].
 
 ==Polls==
-FUDforum supports a complete polling system, which may enable users to add polls to their messages. Permissions to create and vote on polls is controllable by the admins via the [[Moderation#User_Group_Management|group management system]].
+FUDforum supports a complete polling system, which may enable users to add polls to their messages. Permissions to create and vote on polls is controllable by the admins via the [[Moderation#User Group Management|group management system]].
 
 Polls contain multiple choice questions, which can be used to gather user opinions on poll issues or questions. The forum tracks the votes and ensures that people cannot vote more then once to prevent ballot stuffing.
 
@@ -73,9 +73,9 @@ The search form allows the user to specify whether to use the strict AND logic, 
 The search results can be sorted by date, allowing the user to specify whether the most recent messages should be shown first or last.
 
 ==I-Spy and Online Status==
-I-SPY is a neat feature, that [[Global_Settings_Manager#Allow_Action_List|if enabled]] will allow forum users to see what other forum users are doing at this very moment.
+I-SPY is a neat feature, that [[Global Settings Manager#Allow Action List|if enabled]] will allow forum users to see what other forum users are doing at this very moment.
 
-The forum also keeps track of the currently online users, an indicator is placed beside each message showing whether the author of the message is currently online or not. This too can be disabled via the [[Global_Settings_Manager#Logged_In_Users_List_Enabled|global control panel]].
+The forum also keeps track of the currently online users, an indicator is placed beside each message showing whether the author of the message is currently online or not. This too can be disabled via the [[Global Settings Manager#Logged In Users List Enabled|Global Settings Manager]].
 
 ==BBcode==
 BBcode is a series of text formatting tags that allow users to style the text of their messages and signatures. More information about these features as well as the complete list of supported tags can be found [[BBcode|here]].
@@ -91,7 +91,7 @@ If permitted by the administrator, users may choose to associate an avatar image
 ==Custom Tags==
 In FUDforum the administrator can assign users an unlimited number custom tags that would appear on user's profile and beside user's posts. This feature can be used to indicate any special roles or functions of the user.
 
-Custom tags can be added or removed via the [[Moderator/User_Manager#Custom_Tags|user control panel]].
+Custom tags can be added or removed via the [[Moderator/User Manager#Custom Tags|user control panel]].
 
 ==User Ranks==
 User Ranks are assigned to users based on the number of posts they have made on the forum. These ranks may contain a text and or image indicator showing the user's rank.

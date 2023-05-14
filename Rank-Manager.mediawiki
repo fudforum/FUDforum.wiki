@@ -11,7 +11,7 @@ This field contains the text that would be displayed beside the names of all the
 This field may contain raw HTML or an empty (null) value.
 
 ===Rank Image===
-If you wish the rank to be represented by an image enter the name of the image inside this textbox. The images that you wish to use in combination with rank's should be placed inside the forum's images directory, which can be found inside [[Global_Settings_Manager#WWW_ROOT|WWW_ROOT]].
+If you wish the rank to be represented by an image enter the name of the image inside this textbox. The images that you wish to use in combination with rank's should be placed inside the forum's images directory, which can be found inside [[Global Settings Manager#WWW ROOT|WWW_ROOT]].
 
 ===Which Image to Show===
 If you have chosen to have rank represented by an image, you may give this image preference over the user's avatar, that way only 1 image is displayed, or vice versa. You may also choose that both the avatar and the rank image will be displayed.

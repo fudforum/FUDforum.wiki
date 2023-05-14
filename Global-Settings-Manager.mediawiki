@@ -14,7 +14,7 @@ Description of the forum. This description will appear inside the forum and HTML
 This toggle shows you whether or not your forum is enabled as well as allows you to enable and disable your
 forum.
 
-When your forum is disabled the users will see the message you put inside [[Global Settings Manager#Disabled_Reason|Disabled Reason]] when they try to access any of the forum's pages.
+When your forum is disabled the users will see the message you put inside [[Global Settings Manager#Disabled Reason|Disabled Reason]] when they try to access any of the forum's pages.
 
 ===Disabled Reason===
 When your forum is disabled this message, which can contain HTML will be displayed to anyone trying to access the forum's pages.
@@ -132,7 +132,7 @@ By default the cookie path is the path to the forum. For example, if your forum 
 
 ===Cookie Domain===
 
-The domain name for which a cookie is being set, the domain MUST be the same as the one used to access the forum, as specified in the [[Global Settings Manager#WWW_ROOT|WWW_ROOT]] option.  For example, if your site is at "<nowiki>http://www.mysite.com/forum/</nowiki>", this would be .mysite.com.
+The domain name for which a cookie is being set, the domain MUST be the same as the one used to access the forum, as specified in the [[Global Settings Manager#WWW ROOT|WWW_ROOT]] option.  For example, if your site is at "<nowiki>http://www.mysite.com/forum/</nowiki>", this would be .mysite.com.
 
 '''For browser compatibility this values MUST have no less the two '.' in it.'''
 
@@ -187,7 +187,7 @@ Allow users to upload Macromedia Flash avatars, not recommended unless you trust
 
 FUDforum allows for a number of ways that a user can specify their avatar, if avatars are allowed. This option allows you to define is avatars are allowed and if so, what type of avatars the users may use.	
 
-The URL and Uploaded avatars will first need to be approved by the administrator  before they are activated, unless you specified in the [[Global Settings Manager#Custom_Avatar_Settings|Avatar Approval]] option, that the administrator  does not need to approve those avatars.
+The URL and Uploaded avatars will first need to be approved by the administrator  before they are activated, unless you specified in the [[Global Settings Manager#Custom Avatar Settings|Avatar Approval]] option, that the administrator  does not need to approve those avatars.
 
 *'''URL''' The user can specify their avatar by entering a URL of an image.
 
@@ -289,7 +289,7 @@ For GMail, enter your gmail password.
 
 If enabled each new registration will need to be confirmed via E-mail. A special URL will be sent to the e-mail specified by the user during registration, which once accessed will activate their account.
 
-Unconfirmed accounts will be removed after a set amount of days as defined by the [[Global Settings Manager#Unconfirmed_User_Expiry|UNCONF_USER_EXPIRY]] option.
+Unconfirmed accounts will be removed after a set amount of days as defined by the [[Global Settings Manager#Unconfirmed User Expiry|UNCONF_USER_EXPIRY]] option.
 
 ===Administrator E-Mail===
 
@@ -347,7 +347,7 @@ Maximum number of currently logged-in users to show on the front page. The defau
 
 If enabled it allows other forum users to see what their counterparts are doing on the forum at the time (I-SPY system).
 
-''This option requires that the [[Global Settings Manager#Logged_In_Users_List_Enabled|Logged in List]] be enabled.''
+''This option requires that the [[Global Settings Manager#Logged In Users List Enabled|Logged in List]] be enabled.''
 
 ===Online/Offline Status Indicator===
 
@@ -403,7 +403,7 @@ Allows the administrator to specify the default message and topic view.
 
 * '''Tree thread listing/Flat message listing''' The thread listing will be displayed in tree format, while the individual threads will be drawn in flat format.
 
-Note: The last two options will only be available if the [[Global Settings Manager#Allow_Tree_View_of_Thread_Listing|Allow Tree View of Thread Listing]] is enabled.
+Note: The last two options will only be available if the [[Global Settings Manager#Allow Tree View of Thread Listing|Allow Tree View of Thread Listing]] is enabled.
 
 ===Maximum Depth of Thread Listing (tree view)===
 
@@ -437,7 +437,7 @@ Prevent new users from posting spam. Users are required to post more than this a
 
 ===Moved Topic Pointer Expiry===
 
-The number of days to show a pointer (shadow topic) of a [[Moderation#Move_Topic|moved topic]] from the original forum to the new forum. The pointer will be removed after this period of time.
+The number of days to show a pointer (shadow topic) of a [[Moderation#Move Topic|moved topic]] from the original forum to the new forum. The pointer will be removed after this period of time.
 
 ===Use Aliases===
 
@@ -481,7 +481,7 @@ The name that will be used to refer to all unregistered forum users.
 
 ===Quick Pager Link Count===
 
-How many page links to display beside a topic that exceeds 1 page in length as defined by the [[Global Settings Manager#Topics_Per_page|THREADS_PER_PAGE]] option.
+How many page links to display beside a topic that exceeds 1 page in length as defined by the [[Global Settings Manager#Topics Per page|THREADS_PER_PAGE]] option.
 
 ===General Pager Link Count===
 

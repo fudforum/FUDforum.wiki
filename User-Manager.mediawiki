@@ -32,7 +32,7 @@ This options shows whether this user is an administrator or not. By clicking on 
 
 ==E-mail Confirmation==
 
-Whether or not this account has been confirmed via e-mail. [[Global_Settings_Manager#Email_Confirmation|If enabled]] in the admin control panel all new accounts must be confirmed via e-mail before they activated.
+Whether or not this account has been confirmed via e-mail. [[Global Settings Manager#Email Confirmation|If enabled]] in the admin control panel all new accounts must be confirmed via e-mail before they activated.
 
 ==Confirmed Account==
 
@@ -100,11 +100,11 @@ Use fractions to specify bans shorter than one day. For example, a ban of 0.5 re
 
 Send a private message to this user using the private messaging system.
 
-This link will only be available if the [[Global_Settings_Manager#Private_Messaging|private messaging system is enabled]].
+This link will only be available if the [[Global Settings Manager#Private Messaging|private messaging system is enabled]].
 
 ==Send Email==
 
-Send an e-mail to the user. If the [[Global_Settings_Manager#Allow_email|forum's internal email system is enabled]] it will be used, otherwise standard mailto: URL will be given, allowing the administrator to send the e-mail using their mail client.
+Send an e-mail to the user. If the [[Global Settings Manager#Allow email|forum's internal email system is enabled]] it will be used, otherwise standard mailto: URL will be given, allowing the administrator to send the e-mail using their mail client.
 
 ==See Posts==
 

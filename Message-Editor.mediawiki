@@ -4,7 +4,7 @@ FUDforum included [http://www.i18n.com/ i18n] support, which allows the administ
 
 If you are introducing major changes or translating a forum in to another language you're probably better off making the modifications on [[Translating|TranslateWiki]] rather than on this control panel.
 
-After making manual modifications to the message file (bypassing this control panel) please remember to recompile the theme via the [[Administration#Theme_Manager|Theme Manager]] to activate your changes.
+After making manual modifications to the message file (bypassing this control panel) please remember to recompile the theme via the [[Administration#Theme Manager|Theme Manager]] to activate your changes.
 
 ==Editing messages==
 When you access the message editor you are presented with a form that allows you to choose which message file you want to edit and for which theme this message file is for.

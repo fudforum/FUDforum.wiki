@@ -14,7 +14,7 @@ At the top of the MIME management form there is a simple control, which allows y
 
 Click on the upload link to upload the image to the forum.
 
-The preview of the uploaded image will appear on the MIME Management control and the file name will automatically be inserted into the [[#MIME_Icon|MIME Icon]] textbox.
+The preview of the uploaded image will appear on the MIME Management control and the file name will automatically be inserted into the [[#MIME Icon|MIME Icon]] textbox.
 
 ==Editing/Adding MIME Information==
 

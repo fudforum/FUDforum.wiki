@@ -144,7 +144,7 @@ This is the location on your server's hard-drive where the forum's data files wi
  Deny from all
  </Location>
 
-'''The directories that you have specified as [[Installation#Forum_Data_Root|Forum Data Root]] and [[Installation#Server_Root|Server Root]] must exist and the webserver must have the permission to write to those directories before you click on the next link on the install wizard.
+'''The directories that you have specified as [[Installation#Forum Data Root|Forum Data Root]] and [[Installation#Server Root|Server Root]] must exist and the webserver must have the permission to write to those directories before you click on the next link on the install wizard.
 
 On *NIX systems there are several ways you can assign proper permissions to the directories you intend to use. The simplest method is to run command ''chmod 777 /home/user/directory'' in your shell account.
 
@@ -208,7 +208,7 @@ By default, this option has a value of "fud30_", if you are not sure, leave this
 ====Step #3: Cookie Domain====
 Cookies are little bits of information that are stored on the user's computer, which are sent by the browser to the website which set them. Unless otherwise specified, FUDforum uses cookies to track the currently logged in users, thus the user is not required to login every time.
 
-In order for the cookie to be set properly, it needs to have a correct domain specified for which you are sending a cookie. The installation script automatically figures out the most optimal cookie domain based on the URL you've entered in [[Installation#Forum_WWW_Root|step #1]].
+In order for the cookie to be set properly, it needs to have a correct domain specified for which you are sending a cookie. The installation script automatically figures out the most optimal cookie domain based on the URL you've entered in [[Installation#Forum WWW Root|step #1]].
 
 If you decide to change this value '''make sure''' the domain has no less than two dots (2 x '.') in it, for example:
 : .mydomain.com
@@ -226,7 +226,7 @@ These setting are not permanent, and if you so desire, you will be able to chang
 ====Step #5: Admin Account====
 The last step of the installer involves the creation of the first administrator account. You will need to enter the administrator's login name, password and the email address into the specified text boxes. For best security, do not use easily guessable login names like "admin" or "administrator".
 
-You will be able to [[Moderator/User_Manager#Forum_Administrator|add additional administrators]] once the forum is installed.
+You will be able to [[Moderator/User Manager#Forum Administrator|add additional administrators]] once the forum is installed.
 
 ====Installation Complete====
 The forum installation has now been completed, if you click on the next button you will be taken to a login form that will allow you to login into the administrator account you've created on [[Installation#Step #5: Admin Account|step #5]]
