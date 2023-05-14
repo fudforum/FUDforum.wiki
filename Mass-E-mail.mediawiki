@@ -1,4 +1,4 @@
-The '''Mass E-Mail''' [[admin control panel]] allows the administrator to send bulk messages and newsletters to all the registered users of the forum via E-Mail or PM (Private Message). Useful for important update/news information.
+The '''Mass E-Mail''' [[Administration|admin control panel]] allows the administrator to send bulk messages and newsletters to all the registered users of the forum via E-Mail or PM (Private Message). Useful for important update/news information.
 
 ===Send Messages via PM===
 Select this checkbox to send mail via the forum's PM system (only if the forum's [[Global_Settings_Manager#Allow_Private_Messaging|PM system is enabled]]).
