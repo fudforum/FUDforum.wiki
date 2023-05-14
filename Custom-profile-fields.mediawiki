@@ -25,7 +25,6 @@ Choose between "Private", "All users" and "All logged in users".
 ===Editable===
 Who can edit this field? 
 Choose between "User", "Admins only" and "Nobody".
-This option is available starting from [[FUDforum 3.0.4]].
 
 ===Section===
 Is the field part of the mandatory or optional section of the profile page.
