@@ -1,10 +1,10 @@
-The '''Replacement and Censorship''' [[admin control panel]] allows the administrator to replace certain strings in the messages, signatures and biographies of the users with alternate text strings.
+The '''Replacement and Censorship''' [[Administration|admin control panel]] allows the administrator to replace certain strings in the messages, signatures and biographies of the users with alternate text strings.
 
 The most common use of this system is to censor certain words and phrases that the admin feels are inappropriate for the forum. It can also be used to create ''active text'' links. For example, when someone types FUDforum, to replace it with a link to fudforum.org.
 
 The messages and signatures entered prior the the addition of a replace will not be affected by the newly added replace syntax. To update existing messages, use the [[Compact Messages]] control panel.
 
-FUDforum offers two syntaxes afor replacing text ranging from a simple replace to a complex regular expression:
+FUDforum offers two syntaxes for replacing text ranging from a simple replace to a complex regular expression:
 
 ==String Replace==
 The most basic and the easiest to use string replacement option is "String Replace". This option will allow you to specify the 'Replace' string with its alternative the 'With' string. For example, if you specify the replace string as "haystack" and it's alternative as "needle" then -
