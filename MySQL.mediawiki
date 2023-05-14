@@ -5,7 +5,7 @@ One of the following PHP drivers must be implemented to enable MySQL support:
 * pdo_mysql (Portable Data Objects interface)
 
 == Create Database and Assign Privileges ==
-Create a DB & user for your forum from phpMyAdmin or command line:
+Create a DB and user for your forum from phpMyAdmin or command line:
  CREATE IF NOT EXISTS DATABASE fuddb;
  CREATE USER 'fuduser'@'%' IDENTIFIED WITH mysql_native_password AS '***';
  GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, LOCK TABLES ON *.* TO 'fuduser'@'%';
@@ -29,6 +29,3 @@ Method 2 (disabling TCP/IP completely):
 
 Now SQL only listens on local unix sockets, a solution preferred over the first one, because it's always better to reduce the amount of services on a machine (even if they're running on loopback) since it makes it less vulnerable.
 
-== External links ==
-* [http://www.mysql.com/products/database/ MySQL database website]
-* http://en.wikipedia.org/wiki/MySQL
