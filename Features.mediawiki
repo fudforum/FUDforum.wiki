@@ -6,7 +6,7 @@ Unlike many forum packages, we have SEO built right into our system, with SEO fr
 ==Spell Checker==
 FUDforum supports a fully functional spell checker, that [[Global Settings Manager#Spell Checker|if enabled]] would allow forum users to spell check their messages before posting.
 
-The spell checker utilizes PHP's Pspell library and supports multiple languages.
+The spell checker utilizes PHP's Enchant library and supports multiple languages.
 
 ==Templating System==
 FUDforum contains a fully customizable templating system, that allows you to completely customize the the look and feel of your forum. For optimal performance the templates are compiled, so you do not lose any speed as you do

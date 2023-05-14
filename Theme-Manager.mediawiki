@@ -62,7 +62,7 @@ On most *NIX computers you can see the list supported locales by executing this 
 
 ===Spell check language===
 
-This options allows the administrator to select the language pack that pspell will use when spell checking messages posted by users who use this particular theme. This option will automatically have its value filled in when you choose a language.
+This options allows the administrator to select the language that will be used when spell checking messages posted by users who use this particular theme. This option will automatically have its value filled in when you choose a language.
 
 You can disable the spell checker for a particular theme by clicking on the disable link found on right on the option or removing the value of the option.
 

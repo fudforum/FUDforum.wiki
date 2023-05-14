@@ -245,7 +245,7 @@ Note: This limit will only work if the tag style is FUDcode, won't work if you a
 
 Whether or not the spell checker is enabled.
 
-This option will only work if your PHP has the pspell module enabled.
+This option will only work if your PHP has the Enchant module enabled.
 
 ==E-mail Settings==
 
