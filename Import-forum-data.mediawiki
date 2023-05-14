@@ -1,4 +1,4 @@
-The '''Import forum data''' [[admin control panel]] can be used to restore the forum from a datadump.
+The '''Import forum data''' [[Administration|admin control panel]] can be used to restore the forum from a datadump.
 
 Importing forum data would result in the loss of all current data inside the forum. It will delete and then restore all files in your forum's directory. It will also drop and recreate all tables (with the forum's table prefix) in your database.
 
