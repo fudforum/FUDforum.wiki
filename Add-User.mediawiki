@@ -1,4 +1,4 @@
-The '''Add User''' [[admin control panel]] can be used to quickly register new forum accounts.
+The '''Add User''' [[Administration|admin control panel]] can be used to quickly register new forum accounts.
 
 Enter the ''login'', ''password'', ''e-mail address'' and ''real name'' of the new user and click on the ''Add User'' button.
 
