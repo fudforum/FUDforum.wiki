@@ -1,4 +1,4 @@
-The '''Theme Manager''' [[admin control panel]] is the heart of the FUDforum's templating system, this control panel allows the administrator to add, edit and remove the available themes. Users will be able to choose a theme of their choice from the ones available via their profile.
+The '''Theme Manager''' [[Administration|admin control panel]] is the heart of the FUDforum's templating system, this control panel allows the administrator to add, edit and remove the available themes. Users will be able to choose a theme of their choice from the ones available via their profile.
 
 The first part of the control panel allows the administrator to add or edit a theme and language combination. This combination is what the users will see as the theme options in their profile menu.
 
@@ -60,7 +60,7 @@ The correct locale depends on your operating system. For example, one should typ
 
 On most *NIX computers you can see the list supported locales by executing this command: ''locale -a''
 
-===pSpell Language===
+===Spell check language===
 
 This options allows the administrator to select the language pack that pspell will use when spell checking messages posted by users who use this particular theme. This option will automatically have its value filled in when you choose a language.
 
