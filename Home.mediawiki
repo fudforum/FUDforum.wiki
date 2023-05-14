@@ -16,7 +16,7 @@ Here are some of the '''core features''' offered by FUDforum:
 * Built in spell checker (using the enchant library)
 * Ability to use BBcode, HTML or Plain Text inside posts, configurable by the admin
 * Administrator definable ranks for the users bases on number of posts as well as assign an unlimited number of custom tags to individual users
-* 3 types of user avatars
+* Three (3) types of user avatars
 * Ignore list, allows forum members to ignore posts made by other users.
 * Threaded View (by default standard flat view is used)
 * Customizable Find and Replace system, which fully supports both perl regexp (preg) and even str_replace for extremely fast simple replaces
