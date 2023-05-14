@@ -1,4 +1,4 @@
-The '''Account Approval''' [[admin control panel]] can be used to ''approve'' or ''delete'' users who have registered on your forum.
+The '''Account Approval''' [[Administration|admin control panel]] can be used to ''approve'' or ''delete'' users who have registered on your forum.
 
 Sample entry:
  Login: scott
