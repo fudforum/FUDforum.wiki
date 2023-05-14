@@ -1,4 +1,4 @@
-<small>
+<center><small>
 [
 [https://github.com/fudforum/FUDforum/wiki Home]
 ]
@@ -23,4 +23,4 @@
 [
 [https://github.com/fudforum/FUDforum/wiki/Internals Internals]
 ]
-</small>
+</small></center>
