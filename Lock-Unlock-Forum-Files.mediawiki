@@ -1,4 +1,4 @@
-The '''Lock/Unlock Forum Files''' [[admin control panel]] can be used to secure/ protect the forum's files. This utility is only for *NIX installation, it is not available for Windows installations of the forum. The reason for this is that the ''chmod()'' function doesn't work on Windows.
+The '''Lock/Unlock Forum Files''' [[Administration|admin control panel]] can be used to secure/ protect the forum's files. This utility is only for *NIX installation, it is not available for Windows installations of the forum. The reason for this is that the ''chmod()'' function doesn't work on Windows.
 
 FUDforum is designed with a security minded approach to data storage. This means that FUDforum tries to ensure that your forum's data is as secure as possible. Therefore the forum's files are kept with the most minimalistic permissions, allowing only the web server to access those files. Thus they can be altered only using the forum's control panel, preventing other users from seeing and modifying your files.
 
