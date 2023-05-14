@@ -3,7 +3,7 @@ A '''plugin''' (sometimes called an add-in, or extension) is a PHP script that i
 WARNING: If you change existing plugins, copy them to new names to prevent subsequent upgraded from overwriting your changes.
 
 ==Developing new plugins==
-To develop a new pluging, create a new ''*.plugin'' file in your forum's FUDdata/plugins directory or create a new subdirectory for it. All plugins must implement one or more [[#Available hooks|hooks]] by writing PHP functions to handle them.
+To develop a new pluging, create a new ''*.plugin'' file in your forum's FUDdata/plugins directory or create a new subdirectory for it. All plugins must implement one or more hooks by writing PHP functions to handle them.
 
 All '''BBCode plugins''' should have functions for '''both''' BBCODE2HTML (convert the tag to HTML) and HTML2BBCODE (convert the HTML back to a tag).
 
@@ -148,9 +148,9 @@ Deinstall the plugin. This function should return array($ok, $err) - a success a
 Configure the plugin. Display configuration fields and allow the users to change config values.
 
 ===plugin_check===
-Checks and maintenance actions to be performed when the forum's [[Consistency Checker]] runs.
+Checks and maintenance actions to be performed when the forum's [[Forum Consistency|Consistency Checker]] runs.
 
 ==Also see==
 * [[Plugin Manager]], part of the Admin Control Panel that allows administrators to activate or deactivate plugins.
-* [[:Category:Plugins|Plugin directory]], list of available plugins.
+* [[Plugin directory]], list of available plugins.
 
