@@ -1,4 +1,4 @@
-The '''MIME Management''' [[admin control panel]] allows you to manage mime types and icons for the various types of files that the forum's users can attach to their messages.
+The '''MIME Management''' [[Administration|admin control panel]] allows you to manage mime types and icons for the various types of files that the forum's users can attach to their messages.
 
 MIME types are special strings sent to the browser that tell the browser how to interpret the file. For example an ''.exe'' file would have an ''application/application'' MIME type, which would tell the browser that the file should be saved to the user's hard drive instead of trying to open the file. On the other hand for ''.jpg'' images the forum would send an ''image/jpeg'' MIME type, which would tell the browser to display the image in the browser window.
 
