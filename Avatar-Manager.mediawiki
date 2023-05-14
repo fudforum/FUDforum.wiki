@@ -1,4 +1,4 @@
-The '''Avatar Manager''' [[admin control panel]] allows the administrator to manage built-in forum [[avatars]]. Users can then select a personal avatar from the available galleries. Unlike URL and uploaded avatars, these avatars do not require administrator approval before they are activated.
+The '''Avatar Manager''' [[Administration|admin control panel]] allows the administrator to manage built-in forum [[avatars]]. Users can then select a personal avatar from the available galleries. Unlike URL and uploaded avatars, these avatars do not require administrator approval before they are activated.
 
 ==Gallery Management==
 ===Import gallery from===
