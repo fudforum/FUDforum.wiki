@@ -1,4 +1,4 @@
-The '''Message Editor''' [[admin control panel]] allows the administrator to edit FUDforum's messages (for example to make site spesific translations) or to download the latest messages from TranslateWiki.net to your forum.
+The '''Message Editor''' [[Administration|admin control panel]] allows the administrator to edit FUDforum's messages (for example to make site spesific translations) or to download the latest messages from TranslateWiki.net to your forum.
 
 FUDforum included [http://www.i18n.com/ i18n] support, which allows the administrator to easily pick a language other then English for their forum. The i18n supports also makes it easy to translate the forum into languages that are not yet included in the main distribution. I18n support is accomplished by keeping all of the text displayed on the forum in a special file, which can be edited via this control panel or manually with a text editor.
 
