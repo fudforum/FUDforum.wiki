@@ -1,4 +1,4 @@
-The '''Forum Backup''' [[admin control panel]] allows the administrator to generate a backup of all the forum data that is stored on disk and in the database. If PHP's gzip module is available the administrator may choose to compress the backed up data, to save drive space. This backup can later be [[Import forum data|restored]] to a forum running <font color="red">'''the same version'''</font> of the forum. 
+The '''Forum Backup''' [[Administration|admin control panel]] allows the administrator to generate a backup of all the forum data that is stored on disk and in the database. If PHP's gzip module is available the administrator may choose to compress the backed up data, to save drive space. This backup can later be [[Import forum data|restored]] to a forum running <font color="red">'''the same version'''</font> of the forum. 
 
 Note: Responsible forum administrators will not only backup their forums regularly, but also perform test restores after making changes or [[upgrading]] to newer versions of the forum.
 
@@ -47,7 +47,7 @@ Example of an automated Forum Backup Script:
 
 The parameters that are piped to the lynx utility represent the POST data. There are 2 arguments that you can change.
 
-*'''path''' This represents the full path on your harddrive where the backup file will be written to. 
+*'''path''' This represents the full path on your hard-drive where the backup file will be written to. 
 : It is imperative that the user and/or group web-server runs as, has write access to that directory.
 
 *'''compress''' whether or not to compress the backup.
