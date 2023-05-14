@@ -4,7 +4,7 @@ Enter the ''login'', ''password'', ''e-mail address'' and ''real name'' of the n
 
 Additional properties, for example if you need to make the user a moderator or administrator, can be set for users in the [[Moderator/User Manager]] admin control panel once they are created.
 
-Users created via this control panel will not receive a welcome e-mail and no [[plugin]]s will be triggered.
+Users created via this control panel will not receive a welcome e-mail and no [[Plugins|plugin]] will be triggered.
 
 == Also see ==
 * [[FUDAPI]], for bulk loading of users.
