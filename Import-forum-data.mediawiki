@@ -38,7 +38,7 @@ If you cannot log in to the forum (for example, if the previous import failed re
 This is only applicable if you run ''admimport.php'' from a browser (irrelevant if you run from command line).
 
 ===SQL errors while importing a 3.0.1 backup===
-Comment out the following lines from adm/admimport.php before importing a [[FUDforum 3.0.1]] backup (starting from line 194):
+Comment out the following lines from adm/admimport.php before importing a FUDforum 3.0.1 backup (starting from line 194):
  <nowiki>if (__dbtype__ == 'mysql') {
          $line = str_replace("''", "\'", $line);
  } else {
