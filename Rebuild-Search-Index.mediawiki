@@ -1,4 +1,4 @@
-The '''Rebuild Search Index''' [[admin control panel]] allows administrators to rebuild the forum's search index. While this process is running your forum will be disabled.
+The '''Rebuild Search Index''' [[Administration|admin control panel]] allows administrators to rebuild the forum's search index. While this process is running your forum will be disabled.
 
 FUDforum includes a full text search function that allows the user to search the messages posted on the forum by both subject and message body. When a user posts a message the text of that message is automatically added to the search index, unless you've set your Forum's [[Global_Settings_Manager#Forum_Search_Engine|FORUM_SEARCH]] setting to NO.
 
