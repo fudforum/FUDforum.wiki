@@ -1,4 +1,4 @@
-The '''Custom profile fields''' [[admin control panel]] allows the administrator to create and manage custom fields that are displayed in your user's profiles. Custom fields will enable you to specialize your forum and to learn more from your users.
+The '''Custom profile fields''' [[Administration|admin control panel]] allows the administrator to create and manage custom fields that are displayed in your user's profiles. Custom fields will enable you to specialize your forum and to learn more from your users.
 
 == Add New/ Edit Field==
 
