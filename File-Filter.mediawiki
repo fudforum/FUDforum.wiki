@@ -1,4 +1,4 @@
-The '''File Filter''' [[admin control panel]] allows the administrator to specify which files types can be attached to forum messages. This is done by entering the allowed file extensions.
+The '''File Filter''' [[Administration|admin control panel]] allows the administrator to specify which files types can be attached to forum messages. This is done by entering the allowed file extensions.
 
 If no file extensions are listed then ANY file can be attached.
 
