@@ -1,4 +1,4 @@
-The '''Groups Manager''' [[admin control panel]] provides the administrator fined grained control over the actions that the users can perform on the forum.
+The '''Groups Manager''' [[Administration|admin control panel]] provides the administrator fined grained control over the actions that the users can perform on the forum.
 
 For a quick and dirty tutorial on groups and user permissions please check the following post [http://fudforum.org/forum/index.php?t=msg&th=120535&start=0&].
 
