@@ -1,4 +1,4 @@
-The '''Help Editor''' [[admin control panel]] allows administrators to edit or translate FUDforum's help (or FAQ) files.
+The '''Help Editor''' [[Administration|admin control panel]] allows administrators to edit or translate FUDforum's help (or FAQ) files.
 
 When you access the help editor you are presented with a form that allows you to choose the template set and language.
 
