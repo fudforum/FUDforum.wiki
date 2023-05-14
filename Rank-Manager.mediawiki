@@ -1,4 +1,4 @@
-The '''Rank Manager''' allows the administrator to define user ranks that will be assigned to users once they reach a certain number of posts. This control panel allows the administrator to define those ranks.
+The '''Rank Manager''' [[Administration|admin control panel]] allows the administrator to define user ranks that will be assigned to users once they reach a certain number of posts. This control panel allows the administrator to define those ranks.
 
 Each rank is normally a text string, however the administrator may choose to have the rank represented by an image or a combination of an image and text.
 
