@@ -1,4 +1,4 @@
-FUDforum provides out of the box support for '''Oracle''' databases.
+FUDforum experimental support for '''Oracle''' databases.
 
 Several Oracle Database Editions are available to cater for different requirements. For example, ''Oracle Express Edition'' (XE) is a free (no-cost) database that can be used for small to mid-size forums with tens of thousands of posts. ''Oracle Enterprise Edition'', on the other hand, is suited toward high-end forums that requires enterprise scalability and high availability.
 
