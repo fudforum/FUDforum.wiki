@@ -3,9 +3,6 @@
 [https://github.com/fudforum/FUDforum/wiki Home]
 ]
 [
-[https://github.com/fudforum/FUDforum/wiki/Introduction Introduction]
-]
-[
 [https://github.com/fudforum/FUDforum/wiki/Features Features]
 ]
 [
