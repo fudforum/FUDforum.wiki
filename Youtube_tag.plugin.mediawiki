@@ -4,7 +4,7 @@
 None, this plugin can be activated as-is on any forum.
 
 ==Usage==
-If this plugin is enabled, you can use the [youtube]VIDEO_ID[/youtube] tag to embed videos into forum posts. Example:
+If this plugin is enabled, you can use the [youtube]VIDEO_ID[&#47;youtube] tag to embed videos into forum posts. Example:
  [youtube]v4Wy7gRGgeA[/youtube]
 
 ==Hooks==
