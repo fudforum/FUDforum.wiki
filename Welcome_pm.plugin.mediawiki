@@ -1,4 +1,4 @@
-'''Welcome_pm.plugin''' is plugin that will send users a welcome private message (PM) when they confirm their accounts via E-mail. This plugin ships with FUDforum 2.8.1 and later releases. 
+'''Welcome_pm.plugin''' is [[plugins|plugin]] that will send users a welcome private message (PM) when they confirm their accounts via E-mail. This plugin ships with FUDforum 2.8.1 and later releases. 
 
 ==Prerequisites==
 Ensure that your forum's [[Global Settings Manager#Private Messaging|PM system is enabled]] before enabling this plugin.
