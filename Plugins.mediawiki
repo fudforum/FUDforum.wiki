@@ -160,5 +160,3 @@ Checks and maintenance actions to be performed when the forum's [[Forum Consiste
 
 ==Also see==
 * [[Plugin Manager]], part of the Admin Control Panel that allows administrators to activate or deactivate plugins.
-* [[Plugin directory]], list of available plugins.
-
