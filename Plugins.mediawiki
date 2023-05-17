@@ -18,6 +18,8 @@ FUDforum provides the following hooks. More hooks will be added as and when requ
 |-
 ! Hook/ Call-out !! Introduced !! Description
 |-
+| ACCOUNT_DELETE || 3.1.4 || Delete a user account.
+|-
 | AUTO_LOGIN || 3.0.6 || Create new user sessions using external authentication provided by the server, such as Basic Authentication (called prior to the user being shown the login form).
 |-
 | AUTHENTICATE || 2.8.1 || Authenticate users against an external source like an LDAP directory. Example implementation: [[Email_login.plugin]] and [[Ldap.plugin]].
@@ -42,7 +44,13 @@ FUDforum provides the following hooks. More hooks will be added as and when requ
 |-
 | CUSTOM_FIELD_VALIDATE || 3.0.2 || Validate [[custom profile fields]]. Any return value will be shown as an error next to the field.
 |-
-| EMAILCONFIRMED || 2.8.1 || User confirmed his account after registration. Great for sending a welcome message or PM. Example implementation: [[Welcome_pm.plugin]].
+| EMAIL_CHANGED || 3.1.4 || User changed his/her e-mail address.
+|-
+| EMAIL_CONFIRMED || 2.8.1 || User confirmed his account after registration. Great for sending a welcome message or PM. Example implementation: [[Welcome_pm.plugin]]. Name changed from "EMAILCONFIRMED" to "EMAIL_CONFIRMED" in 3.1.4.
+|-
+| GROUP_JOIN || 3.1.4 || User joins a group.
+|-
+| GROUP_LEAVE || 3.1.4 || User leaves a group.
 |-
 | HTML2BBCODE || 2.8.1 || Convert HTML code to BBcode tags (edit post). Example implementation: [[Youtube_tag.plugin]].
 |-
@@ -56,7 +64,7 @@ FUDforum provides the following hooks. More hooks will be added as and when requ
 |-
 | POST_POST || 3.0.4 || Perform actions after a user posted a message.
 |-
-| <s>PREREGISTRATION</s> PRE_REGISTER || <s>2.8.1</s> 3.0.4 || Additional checks before allowing a user to register. For example, checks against the Botscout API or assign user an avatar image. Example implementations: [[Botscout.plugin]], [[Gravatar.plugin]].
+| PRE_REGISTER || 3.0.4 || Additional checks before allowing a user to register. For example, checks against the Botscout API or assign user an avatar image. Example implementations: [[Botscout.plugin]], [[Gravatar.plugin]].
 |-
 | POST_REGISTER || 3.0.4 || Perform actions after a user was registered.
 |-
