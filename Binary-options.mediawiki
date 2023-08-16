@@ -222,6 +222,11 @@ This page is meant for developers to see what '''binary values''' are in use for
 |-
 | KARMA || 4 || Enable karma / user reputation system. If enabled, member can upvote or downvote other members.
 |-
+| PAGES_ENABLED || 8 || Display pages icon on menu. This setting will automatically be enaled if there are pages that should be shown in the List of Pages.
+|-
+| BLOG_ENABLED || 16 || Enable the forum's blog/ portal page.
+|-
+| BLOG_HOMEPAGE || 31 || Show blog/portal page as the front page.
 |}
 
 ==Example==
