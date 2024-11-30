@@ -7,7 +7,7 @@ Description of FUDforum table '''fud30_attach'''. This table tracks files that a
 |-
 | id || int(11) || NO || PRI || - || auto_increment
 |-
-| location || varchar(255) || NO || - || - || Path to attachment on disk.
+| location || varchar(255) || NO || - || - || Full path to attachment on disk.
 |-
 | original_name || varchar(255) || YES || - || - || Attachment's file name.
 |-
@@ -35,3 +35,8 @@ Description of FUDforum table '''fud30_attach'''. This table tracks files that a
 |-
 | fud30_attach_i_mp || NOT UNIQUE || attach_opt || 2 || 
 |}
+
+== Migration ==
+The location column contains the full path to the file on the server. This creates problems when moving FUDforum to a different server. To fix this, you will have to update the table manually, to change the path prefix. For example:
+ CREATE TABLE fud30_attach_bck AS SELECT * FROM fud30_attach;
+ UPDATE fud30_attach SET location=replace(location,'/var/www/vhosts/mysite.com/httpdocs','/home/mysite/htdocs/mysite.com');
