@@ -44,6 +44,8 @@ FUDforum provides the following hooks. More hooks will be added as and when requ
 |-
 | CUSTOM_FIELD_VALIDATE || 3.0.2 || Validate [[custom profile fields]]. Any return value will be shown as an error next to the field.
 |-
+| EDITOR || 3.1.4 || Enhanced textarea functionality, like WYSIWYG editing.
+|-
 | EMAIL_CHANGED || 3.1.4 || User changed his/her e-mail address.
 |-
 | EMAIL_CONFIRMED || 2.8.1 || User confirmed his account after registration. Great for sending a welcome message or PM. Example implementation: [[Welcome_pm.plugin]]. Name changed from "EMAILCONFIRMED" to "EMAIL_CONFIRMED" in 3.1.4.
