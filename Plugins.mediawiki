@@ -18,7 +18,7 @@ FUDforum provides the following hooks. More hooks will be added as and when requ
 |-
 ! Hook/ Call-out !! Introduced !! Description
 |-
-| ACCOUNT_DELETE || 3.1.4 || Delete a user account.
+| ACCOUNT_DELETE || 3.2.0 || Delete a user account.
 |-
 | AUTO_LOGIN || 3.0.6 || Create new user sessions using external authentication provided by the server, such as Basic Authentication (called prior to the user being shown the login form).
 |-
@@ -44,21 +44,23 @@ FUDforum provides the following hooks. More hooks will be added as and when requ
 |-
 | CUSTOM_FIELD_VALIDATE || 3.0.2 || Validate [[custom profile fields]]. Any return value will be shown as an error next to the field.
 |-
-| EDITOR || 3.1.4 || Enhanced textarea functionality, like WYSIWYG editing.
+| EDITOR || 3.2.0 || Enhanced textarea functionality, like WYSIWYG editing.
 |-
-| EMAIL_CHANGED || 3.1.4 || User changed his/her e-mail address.
+| EMAIL_CHANGED || 3.2.0 || User changed his/her e-mail address.
 |-
-| EMAIL_CONFIRMED || 2.8.1 || User confirmed his account after registration. Great for sending a welcome message or PM. Example implementation: [[Welcome_pm.plugin]]. Name changed from "EMAILCONFIRMED" to "EMAIL_CONFIRMED" in 3.1.4.
+| EMAIL_CONFIRMED || 2.8.1 || User confirmed his account after registration. Great for sending a welcome message or PM. Example implementation: [[Welcome_pm.plugin]]. Name changed from "EMAILCONFIRMED" to "EMAIL_CONFIRMED" in 3.2.0.
 |-
-| GROUP_JOIN || 3.1.4 || User joins a group.
+| GROUP_JOIN || 3.2.0 || User joins a group.
 |-
-| GROUP_LEAVE || 3.1.4 || User leaves a group.
+| GROUP_LEAVE || 3.2.0 || User leaves a group.
 |-
 | HTML2BBCODE || 2.8.1 || Convert HTML code to BBcode tags (edit post). Example implementation: [[Youtube_tag.plugin]].
 |-
 | INITUSER || 2.8.1 || Initialize user session. Great for setting themes based on the browser's language or routing mobile phones to a "lo-fi" theme. Example implementation: [[Theme_router.plugin]].
 |-
 | LOGERR || 3.0.2 || Alter, suppress or log error messages. Can be used to write messages to the syslog, DB table, file or even mail messages to the webmaster. Example implementation: [[Syslog.plugin]].
+|-
+| OAUTH || 3.2.0 || Call an OAUTH Login Provider to register and/or login forum users.
 |-
 | POST_BACKUP || 3.0.3 || Perform actions after a backup is taken. Handy for sending notifications and initiating off-site copies. Example implementations: [[Ftp_backup.plugin]] and [[Dropbox.plugin]].
 |-
