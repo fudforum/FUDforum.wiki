@@ -16,7 +16,7 @@ Compress the backup file using Gzip compression. This will make the backup proce
 
 ===Skip Search Index===
 
-Do not backup search related database tables. If you select this option you will have to [[Rebuild_Search_Index|rebuild your search index]] after [[Import_forum_data|importing the dump]]. This will make the backup much smaller and quicker, especially on large forums.
+Do not backup search related database tables. If you select this option you will have to [[Rebuild-Search-Index|rebuild your search index]] after [[Import-forum-data|importing the dump]]. This will make the backup much smaller and quicker, especially on large forums.
 
 ==Common tasks==
 Besides using the provided Admin Control Panel, users may also need to run backups from command line and schedule them via cron or other system schedulers.
