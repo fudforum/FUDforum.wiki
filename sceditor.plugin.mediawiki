@@ -1,4 +1,4 @@
-'''Sceditor.plugin''' is a [[plugin|plugin]] that allows WYSIWYG editing with [SCEditor](http://sceditor.com/).
+'''Sceditor.plugin''' is a [[Plugins|plugin]] that allows WYSIWYG editing with [SCEditor](http://sceditor.com/).
 
 ==Prerequisites==
 None, this plugin can be uploaded and activated as-is on any forum (FUDforum 3.2.0 or higher).
