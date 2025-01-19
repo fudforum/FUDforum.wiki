@@ -20,5 +20,5 @@
 [
 [https://github.com/fudforum/FUDforum/wiki/Internals Internals]
 ]
-<br /><sub>Mirror for robots like Google that cannot index GitHUB Wiki Pages: https://github-wiki-see.page/m/fudforum/FUDforum/wiki/Home</sub>
+<br /><sub>Mirror for robots like Google that cannot index GitHUB Wiki Pages: https://github-wiki-see.page/m/fudforum/FUDforum/wiki_index</sub>
 </small></p>
