@@ -57,6 +57,3 @@ FUDforum also supports all the '''standard features''' you may come to expect fr
 
 
 Many other smaller features are available, however they are too numerous to list here. It is the goal of FUDforum to provide a complete and robust forum package that can satisfy all of your needs.
-
-<sub>The below mirror is for robots like Google that cannot index GitHUB Wiki Pages:
-https://github-wiki-see.page/m/fudforum/FUDforum/wiki/Home</sub>
