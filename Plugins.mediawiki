@@ -44,7 +44,7 @@ FUDforum provides the following hooks. More hooks will be added as and when requ
 |-
 | CUSTOM_FIELD_VALIDATE || 3.0.2 || Validate [[custom profile fields]]. Any return value will be shown as an error next to the field.
 |-
-| EDITOR || 3.2.0 || Enhanced textarea functionality, like WYSIWYG editing.
+| EDITOR || 3.2.0 || Enhanced textarea functionality, like WYSIWYG editing. Example implementation: [[sceditor.plugin]].
 |-
 | EMAIL_CHANGED || 3.2.0 || User changed his/her e-mail address.
 |-
