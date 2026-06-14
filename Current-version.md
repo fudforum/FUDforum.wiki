@@ -1,1 +1,1 @@
-3.2.0::https://sourceforge.net/projects/fudforum/files/FUDforum_3.2.0.zip/download
+3.2.1::https://sourceforge.net/projects/fudforum/files/FUDforum_3.2.1.zip/download
