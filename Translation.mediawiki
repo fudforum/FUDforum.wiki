@@ -42,4 +42,4 @@ A utility, ''tr_status.php'' (in install/forum_data/thm/default/i18n), is also a
 ==External links==
 * [http://translatewiki.net/wiki/Translating:FUDforum FUDforum's page on translatewiki.net]
 * [http://translatewiki.net/w/i.php?title=Special:RecentChanges&namespace=1218&translations=only Recent translation activity]
-* [http://translatewiki.net/wiki/Translating:FUDforum/stats/trunk Translation statistics]
+* [https://translatewiki.net/w/i.php?title=Special:MessageGroupStats&group=out-fudforum Translation statistics]
