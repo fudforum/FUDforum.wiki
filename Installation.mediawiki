@@ -27,7 +27,7 @@ To test your PHP setup is pretty simple, create a file called ''test.php'' in yo
 If your PHP is installed correctly this will provide a full page of diagnostic information. If you do not get the diagnostic information your PHP is misconfigured and is not working. If you are running your own web server consider installing PHP (resources at http://www.php.net), if you are using a hosting provider ask them to install PHP, or consider switching to provider that does offer PHP.
 
 Once you get the phpinfo page, things to look for are:
-* PHP version - must be 7 or higher.
+* PHP version - must be 8.2 or higher.
 * Database support - you should see a section for MySQL, PostgreSQL, SQLite or whatever database you will use. If not, ask your server admin to enable it.
 * Enchant support - not required for FUDforum to run, but if you intend to use the built in spell checker, enchant support must be enabled.
 
